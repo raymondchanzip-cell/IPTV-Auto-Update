@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV
-http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
+https://cdn.qd.je/163189/viu
 #EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV (備用1)
-http://r.jdshipin.com/TcKr2
+http://cdn5.163189.xyz/163189/viu
 #EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV (備用2)
-https://hrtv.118138.xyz/hr/VklVVFY.m3u8
+https://cdn.hkdtmb.com/hls/99/index.m3u8
 #EXTINF:-1 tvg-id="NowNews.hk" group-title="香港",Now新聞台
 http://cdn5.163189.xyz/163189/now
 #EXTINF:-1 tvg-id="JadeNA.hk" group-title="香港",翡翠台北美版
