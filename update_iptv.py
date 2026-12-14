@@ -15,6 +15,11 @@ HK_EXTRA_SOURCE = "https://raw.githubusercontent.com/ineed2underfit/hk-iptv/main
 
 # 台灣聚合來源（judy-gotv 自動更新，繁體名，兩份互為備用線）
 # 及港澳台聚合來源（suxuang，簡體名，只抽白名單頻道作備用線）
+CN_EXTRA_SOURCES = [
+    "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8",
+    "https://raw.githubusercontent.com/CCSH/IPTV/main/live_lite.m3u",
+]
+
 EXTRA_SOURCES = [
     "https://raw.githubusercontent.com/judy-gotv/iptv/main/4gtv.m3u",
     "https://raw.githubusercontent.com/judy-gotv/iptv/main/litv.m3u",
@@ -39,12 +44,34 @@ PINNED_CHANNELS = [
     ("香港", "無線新聞台", "TVBNews.hk", [
         "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
     ]),
-    ("香港", "明珠台", "Pearl.hk", [
-        "https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8",
-    ]),
     ("香港", "HOY TV", "HOYTV.hk", [
         "http://media.fantv.hk/m3u8/archive/channel2_stream1.m3u8",
     ]),
+    ("台灣", "緯來體育台", "VideolandSports.tw", [
+        "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
+        "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8",
+        "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8",
+        "https://smart.pendy.dpdns.org/Smart.php?id=videolandsport",
+        "rtmp://f13h.mine.nu/sat/tv721",
+        "rtmp://59.124.75.138/sat/tv721",
+    ]),
+    ("台灣", "愛爾達體育1台", "ELTA1.tw", [
+        "http://198.16.64.10:8278/eltasport_twn/playlist.m3u8?tid=MB5B8133126081331260&ct=19225&tsum=5cb9d121709b107014d31cf856f3572e",
+        "https://stream1.freetv.fun/eltaai-er-da-ti-yu--1--wj-1.ctv",
+    ]),
+    ("台灣", "愛爾達體育2台", "ELTA2.tw", [
+        "http://198.16.64.10:8278/eltasport2_twn/playlist.m3u8?tid=MCDC5093685750936857&ct=19225&tsum=592e009b281ea2abc43b21768cb1bec0",
+        "https://stream1.freetv.fun/eltaai-er-da-ti-yu--2--wj-1.ctv",
+    ]),
+    ("台灣", "愛爾達體育3台", "ELTA3.tw", [
+        "http://198.16.64.10:8278/eltasport3_twn/playlist.m3u8?tid=MCDC5093685750936857&ct=19225&tsum=592e009b281ea2abc43b21768cb1bec0",
+        "https://stream1.freetv.fun/eltaai-er-da-ti-yu--3--wj-1.ctv",
+    ]),
+    ("澳門", "澳視澳門台", "TDMOuMun.mo", ["https://cdn.qd.je/163189/asam"]),
+    ("澳門", "澳門綜藝頻道", "TDMEntertainment.mo", ["https://cdn.qd.je/163189/amzy"]),
+    ("澳門", "澳門體育頻道", "TDMSports.mo", ["https://cdn.qd.je/163189/amty"]),
+    ("澳門", "澳門衛星頻道", "TDMMacauSatellite.mo", ["https://cdn.qd.je/163189/as"]),
+    ("澳門", "澳門蓮花衛視", "LotusTV.mo", ["https://cdn.qd.je/163189/amlh"]),
 ]
 
 # Carson 實測不能看／沒聲音的線路，自動更新時一律剔除。
@@ -81,6 +108,9 @@ BLOCKED_URLS = {
     "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8",
     "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
     "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/index_2052_av-b.m3u8",
+    "https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8",
+    "https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8",
+    "https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8",
 }
 
 
@@ -120,6 +150,12 @@ def channel_key(info, region):
     match = re.search(r'tvg-id="([^"]+)"', info, re.IGNORECASE)
     ident = match.group(1).strip().lower().split("@", 1)[0] if match else ""
     raw_name = split_extinf(info)[2].strip()
+    if region == "中国大陆":
+        tvg_match0 = re.search(r'tvg-id="([^"@]+)', info, re.IGNORECASE)
+        mapped0 = CN_NAME_MAP.get(tvg_match0.group(1)) if tvg_match0 else None
+        canonical0 = cn_canonical(mapped0 or raw_name)
+        if canonical0:
+            return (region, canonical0)
     tvg_match = re.search(r'tvg-id="([^"@]+)', info, re.IGNORECASE)
     mapped = HK_TW_MO_NAME_MAP.get(tvg_match.group(1)) if tvg_match else None
     canonical = canonical_name(region, mapped or raw_name)
@@ -247,11 +283,11 @@ HK_TW_MO_NAME_MAP = {
 }
 
 # Carson 台灣頻道名單（繁體中文），台灣分組按此順序排列
-TW_ORDER = ['民視', 'CNN新聞台', '台視', '人間衛視', '中視', '大愛電視台', '華視', '霹靂台灣台', '公共電視台', '公視台語台', '好消息衛星', '原住民頻道', '客家電視台', 'BBC Earth', 'Discovery', 'TLC旅遊生活頻道', '動物星球', 'NHK', 'Nick Jr. 頻道', 'CN 卡通頻道', '東森幼幼台', '緯來綜合台', '八大第 1 台', '八大綜合台', '三立台灣台', '三立都會台', '超視', '東森綜合台', '中天綜合台', '彰化資訊台', '東森購物 2 台', 'momo 2 台', '東風衛視', 'MUCH TV', '中天娛樂台', '三大一台', '八大戲劇台', 'TVBS 歡樂台', '緯來戲劇台', '高點綜合台', 'JET-TV', '東森購物 3 台', '東森購物 1 台', 'momo 1 台', '壹電視新聞台', '年代新聞台', '東森新聞台', '民視新聞台', '三立新聞台', 'TVBS新聞台', 'TVBS', '東森財經新聞台', '非凡新聞台', 'ViVa 1 台', '東森購物 5 台', 'Warner TV', '東森電影台', '緯來電影台', '冠軍電視台', 'HBO', '東森洋片台', 'LS TIME 電影台', '好萊塢電影台', 'AXN', '緯來育樂台', 'CINEMAX', '緯來體育台', 'DAZN 1', 'DAZN 2', 'MOMO 綜合台', '緯來日本台', 'BBC Lifestyle Channel', '國興衛視', '八大娛樂台', '東森戲劇台', 'NHK新聞資訊台', '信吉電視台', '海豚綜合台', '台藝衛視', 'Z頻道', '天良綜合台', '世界衛視', '非凡商業台', '高點育樂台', '鏡電視新聞台', '運通財經台', 'SBN全球財經', '大愛二台', '誠心電視台', '彰化生活台', '台灣綜合台', '三立 iNEWS', 'MTV綜合電視台', '信大電視台', '好消息二台', '慈悲電視台', '寰宇新聞台', '十方法界', '華藏佛教頻道', 'Animax 卡通台', '冠軍夢想台', '全大電視台', '公視兒少台', '正德電視台', '華視教育體育文化台', '台灣番薯電視台', '富立電視台', '華藝台灣台', '紅豆電視台', '新天地民俗台', '三聖電視台', '威達超舜生活台', '天美麗電視台', '大立電視台', '双子衛視', '國會頻道 1', '國會頻道 2', '唯心電視台', '希望電視台', '寶島文化台', '生命電視台', '寰宇新聞台灣台', '華視新聞資訊台', '民視第一台', '民視台灣台', '中視菁采台', '中視新聞台', '台視新聞台', '台視財經台', '台視綜合台', 'Taiwan Plus', 'SMART知識頻道', 'BBC NEWS', '法國 TV-5', '德國之聲亞洲台', '阿里郎電視台', '新唐人亞太台', 'FRANCE 24', 'NiceTV靖天歡樂台', '靖天綜合台', '靖洋卡通台Nice Bingo', '靖天卡通台', '靖天資訊台', '靖天育樂台', '靖天映畫台', 'KLT 靖天國際台', '靖天日本台', '亞洲旅遊台', '博斯高球 一台', '博斯高球 二台', '博斯運動 一台', '博斯運動 二台', '博斯網球台', '博斯魅力台', '博斯無限台', '博斯無限2台', 'Love Nature', '樂活頻道', '潘朵啦粉紅台', '彩虹頻道', 'HAPPY', 'HI-PLAY', 'HOT', '松視 1 台', '松視 2 台']
+TW_ORDER = ['民視', 'CNN新聞台', '台視', '人間衛視', '中視', '大愛電視台', '華視', '霹靂台灣台', '公共電視台', '公視台語台', '好消息衛星', '原住民頻道', '客家電視台', 'BBC Earth', 'Discovery', 'TLC旅遊生活頻道', '動物星球', 'NHK', 'Nick Jr. 頻道', 'CN 卡通頻道', '東森幼幼台', '緯來綜合台', '八大第 1 台', '八大綜合台', '三立台灣台', '三立都會台', '超視', '東森綜合台', '中天綜合台', '彰化資訊台', '東森購物 2 台', 'momo 2 台', '東風衛視', 'MUCH TV', '中天娛樂台', '三大一台', '八大戲劇台', 'TVBS 歡樂台', '緯來戲劇台', '高點綜合台', 'JET-TV', '東森購物 3 台', '東森購物 1 台', 'momo 1 台', '壹電視新聞台', '年代新聞台', '東森新聞台', '民視新聞台', '三立新聞台', 'TVBS新聞台', 'TVBS', '東森財經新聞台', '非凡新聞台', 'ViVa 1 台', '東森購物 5 台', 'Warner TV', '東森電影台', '緯來電影台', '冠軍電視台', 'HBO', '東森洋片台', 'LS TIME 電影台', '好萊塢電影台', 'AXN', '緯來育樂台', 'CINEMAX', '緯來體育台', '愛爾達體育1台', '愛爾達體育2台', '愛爾達體育3台', 'DAZN 1', 'DAZN 2', 'MOMO 綜合台', '緯來日本台', 'BBC Lifestyle Channel', '國興衛視', '八大娛樂台', '東森戲劇台', 'NHK新聞資訊台', '信吉電視台', '海豚綜合台', '台藝衛視', 'Z頻道', '天良綜合台', '世界衛視', '非凡商業台', '高點育樂台', '鏡電視新聞台', '運通財經台', 'SBN全球財經', '大愛二台', '誠心電視台', '彰化生活台', '台灣綜合台', '三立 iNEWS', 'MTV綜合電視台', '信大電視台', '好消息二台', '慈悲電視台', '寰宇新聞台', '十方法界', '華藏佛教頻道', 'Animax 卡通台', '冠軍夢想台', '全大電視台', '公視兒少台', '正德電視台', '華視教育體育文化台', '台灣番薯電視台', '富立電視台', '華藝台灣台', '紅豆電視台', '新天地民俗台', '三聖電視台', '威達超舜生活台', '天美麗電視台', '大立電視台', '双子衛視', '國會頻道 1', '國會頻道 2', '唯心電視台', '希望電視台', '寶島文化台', '生命電視台', '寰宇新聞台灣台', '華視新聞資訊台', '民視第一台', '民視台灣台', '中視菁采台', '中視新聞台', '台視新聞台', '台視財經台', '台視綜合台', 'Taiwan Plus', 'SMART知識頻道', 'BBC NEWS', '法國 TV-5', '德國之聲亞洲台', '阿里郎電視台', '新唐人亞太台', 'FRANCE 24', 'NiceTV靖天歡樂台', '靖天綜合台', '靖洋卡通台Nice Bingo', '靖天卡通台', '靖天資訊台', '靖天育樂台', '靖天映畫台', 'KLT 靖天國際台', '靖天日本台', '亞洲旅遊台', '博斯高球 一台', '博斯高球 二台', '博斯運動 一台', '博斯運動 二台', '博斯網球台', '博斯魅力台', '博斯無限台', '博斯無限2台', 'Love Nature', '樂活頻道', '潘朵啦粉紅台', '彩虹頻道', 'HAPPY', 'HI-PLAY', 'HOT', '松視 1 台', '松視 2 台']
 
 # 聚合來源/舊名稱 -> 統一頻道名；同台多條線路歸入同一組作備用
-NAME_ALIASES = {'大愛電視': '大愛電視台', '好消息': '好消息衛星', '好消息電視台': '好消息衛星', '好消息2台': '好消息二台', 'TVBS新聞': 'TVBS新聞台', 'TVBS 歡樂台': 'TVBS 歡樂台', 'TVBS歡樂台': 'TVBS 歡樂台', '華視新聞': '華視新聞資訊台', '中視新聞': '中視新聞台', '台視新聞': '台視新聞台', '台視財經': '台視財經台', '三立新聞iNEWS': '三立 iNEWS', '國會頻道1': '國會頻道 1', '國會頻道2': '國會頻道 2', '國會頻道1台': '國會頻道 1', '國會頻道2台': '國會頻道 2', 'SMART知識台': 'SMART知識頻道', 'Nice TV 靖天歡樂台': 'NiceTV靖天歡樂台', 'Nice TV靖天歡樂台': 'NiceTV靖天歡樂台', '靖洋卡通Nice Bingo': '靖洋卡通台Nice Bingo', 'KLT-靖天國際台': 'KLT 靖天國際台', '靖天映畫': '靖天映畫台', '博斯高球台': '博斯高球 一台', '博斯高球二台': '博斯高球 二台', '博斯運動一台': '博斯運動 一台', '博斯運動二台': '博斯運動 二台', '博斯無限二台': '博斯無限2台', '東森購物一台': '東森購物 1 台', '東森購物二台': '東森購物 2 台', '東森購物三台': '東森購物 3 台', '東森購物1台': '東森購物 1 台', '東森購物2台': '東森購物 2 台', '東森購物3台': '東森購物 3 台', 'Nick Jr. 兒童頻道': 'Nick Jr. 頻道', 'ARIRANG阿里郎頻道': '阿里郎電視台', 'DW德國之聲': '德國之聲亞洲台', 'FRANCE24 英文台': 'FRANCE 24', 'NHK WORLD-JAPAN': 'NHK新聞資訊台', 'SBN全球財經台': 'SBN全球財經', 'AXN台灣': 'AXN', 'Cinemax台灣': 'CINEMAX', 'HBO台灣': 'HBO', 'Discovery探索頻道台灣': 'Discovery', '原住民族電視台': '原住民頻道', '台灣原住民族電視台': '原住民頻道', '信吉衛視': '信吉電視台', '新唐人亞太電視台': '新唐人亞太台', '公視': '公共電視台', '民视': '民視', '台视': '台視', '中视': '中視', '华视': '華視', '中天娱乐': '中天娛樂台', '三立都会': '三立都會台', '三立新闻': '三立新聞台', '非凡新闻': '非凡新聞台', '非凡商业台': '非凡商業台', '寰宇新闻': '寰宇新聞台', '年代新闻': '年代新聞台', '东森新闻': '東森新聞台', '东森超视': '超視', '东森财经': '東森財經新聞台', '东森电影': '東森電影台', '东森综合': '東森綜合台', '东森洋片': '東森洋片台', '东森戏剧': '東森戲劇台', '民视新闻台': '民視新聞台', '民视台湾台': '民視台灣台', '民视第一台': '民視第一台', '中视菁采': '中視菁采台', '中视新闻': '中視新聞台', '华视新闻': '華視新聞資訊台', '台视新闻': '台視新聞台', '纬来日本': '緯來日本台', '纬来电影': '緯來電影台', '纬来体育': '緯來體育台', '纬来育乐': '緯來育樂台', '大爱1台': '大愛電視台', '大爱2台': '大愛二台', '大立电视台': '大立電視台', '番薯台': '台灣番薯電視台', '人间卫视': '人間衛視', '八大戏剧台': '八大戲劇台', 'DAZN体育1': 'DAZN 1', 'DAZN体育2': 'DAZN 2', 'Pet Club TV': '寵物俱樂部頻道', '凤凰中文': '鳳凰衛視中文台', '凤凰资讯': '鳳凰衛視資訊台', '美亚电影': '美亞電影台', '美亚电影台': '美亞電影台', '天映频道': '天映頻道', '澳视澳门': '澳視澳門台', '澳视卫星': '澳門衛星頻道', '澳门体育': '澳門體育頻道', '澳门综艺': '澳門綜藝頻道', '莲花卫视': '澳門蓮花衛視', 'RTHK TV 31': 'RTHK電視31', 'RTHK TV 32': 'RTHK電視32', 'RTHK TV 33': 'RTHK電視33', 'RTHK TV 34': 'RTHK電視34', 'RTHK TV 35': 'RTHK電視35', 'RTHK31': 'RTHK電視31', 'RTHK32': 'RTHK電視32', '港台電視31 (官方)': 'RTHK電視31', '港台電視32 (官方)': 'RTHK電視32', '港台电视31': 'RTHK電視31', '港台电视32': 'RTHK電視32'}
-ALIAS_REGION = {"博斯運動一台": "台灣", "博斯運動二台": "台灣", "博斯無限二台": "台灣", '大愛電視': '台灣', '好消息': '台灣', '好消息電視台': '台灣', '好消息2台': '台灣', 'TVBS新聞': '台灣', 'TVBS 歡樂台': '台灣', 'TVBS歡樂台': '台灣', '華視新聞': '台灣', '中視新聞': '台灣', '台視新聞': '台灣', '台視財經': '台灣', '三立新聞iNEWS': '台灣', '國會頻道1': '台灣', '國會頻道2': '台灣', '國會頻道1台': '台灣', '國會頻道2台': '台灣', 'SMART知識台': '台灣', 'Nice TV 靖天歡樂台': '台灣', 'Nice TV靖天歡樂台': '台灣', '靖洋卡通Nice Bingo': '台灣', 'KLT-靖天國際台': '台灣', '靖天映畫': '台灣', '博斯高球台': '台灣', '博斯高球二台': '台灣', '東森購物一台': '台灣', '東森購物二台': '台灣', '東森購物三台': '台灣', '東森購物1台': '台灣', '東森購物2台': '台灣', '東森購物3台': '台灣', 'Nick Jr. 兒童頻道': '台灣', 'ARIRANG阿里郎頻道': '台灣', 'DW德國之聲': '台灣', 'FRANCE24 英文台': '台灣', 'NHK WORLD-JAPAN': '台灣', 'SBN全球財經台': '台灣', 'AXN台灣': '台灣', 'Cinemax台灣': '台灣', 'HBO台灣': '台灣', 'Discovery探索頻道台灣': '台灣', '原住民族電視台': '台灣', '台灣原住民族電視台': '台灣', '信吉衛視': '台灣', '新唐人亞太電視台': '台灣', '公視': '台灣', '民视': '台灣', '台视': '台灣', '中视': '台灣', '华视': '台灣', '中天娱乐': '台灣', '三立都会': '台灣', '三立新闻': '台灣', '非凡新闻': '台灣', '非凡商业台': '台灣', '寰宇新闻': '台灣', '年代新闻': '台灣', '东森新闻': '台灣', '东森超视': '台灣', '东森财经': '台灣', '东森电影': '台灣', '东森综合': '台灣', '东森洋片': '台灣', '东森戏剧': '台灣', '民视新闻台': '台灣', '民视台湾台': '台灣', '民视第一台': '台灣', '中视菁采': '台灣', '中视新闻': '台灣', '华视新闻': '台灣', '台视新闻': '台灣', '纬来日本': '台灣', '纬来电影': '台灣', '纬来体育': '台灣', '纬来育乐': '台灣', '大爱1台': '台灣', '大爱2台': '台灣', '大立电视台': '台灣', '番薯台': '台灣', '人间卫视': '台灣', '八大戏剧台': '台灣', 'DAZN体育1': '台灣', 'DAZN体育2': '台灣', 'Pet Club TV': '香港', '凤凰中文': '香港', '凤凰资讯': '香港', '美亚电影': '香港', '美亚电影台': '香港', '天映频道': '香港', '澳视澳门': '澳門', '澳视卫星': '澳門', '澳门体育': '澳門', '澳门综艺': '澳門', '莲花卫视': '澳門', 'RTHK TV 31': '香港', 'RTHK TV 32': '香港', 'RTHK TV 33': '香港', 'RTHK TV 34': '香港', 'RTHK TV 35': '香港', 'RTHK31': '香港', 'RTHK32': '香港', '港台電視31 (官方)': '香港', '港台電視32 (官方)': '香港', '港台电视31': '香港', '港台电视32': '香港'}
+NAME_ALIASES = {'大愛電視': '大愛電視台', '好消息': '好消息衛星', '好消息電視台': '好消息衛星', '好消息2台': '好消息二台', 'TVBS新聞': 'TVBS新聞台', 'TVBS 歡樂台': 'TVBS 歡樂台', 'TVBS歡樂台': 'TVBS 歡樂台', '華視新聞': '華視新聞資訊台', '中視新聞': '中視新聞台', '台視新聞': '台視新聞台', '台視財經': '台視財經台', '三立新聞iNEWS': '三立 iNEWS', '國會頻道1': '國會頻道 1', '國會頻道2': '國會頻道 2', '國會頻道1台': '國會頻道 1', '國會頻道2台': '國會頻道 2', 'SMART知識台': 'SMART知識頻道', 'Nice TV 靖天歡樂台': 'NiceTV靖天歡樂台', 'Nice TV靖天歡樂台': 'NiceTV靖天歡樂台', '靖洋卡通Nice Bingo': '靖洋卡通台Nice Bingo', 'KLT-靖天國際台': 'KLT 靖天國際台', '靖天映畫': '靖天映畫台', '博斯高球台': '博斯高球 一台', '三立台湾台': '三立台灣台', '东森幼幼台': '東森幼幼台', '纬来体育台': '緯來體育台', '纬来戏剧台': '緯來戲劇台', '纬来日本台': '緯來日本台', '纬来综合台': '緯來綜合台', '纬来育乐台': '緯來育樂台', '八大娱乐台': '八大娛樂台', '八大第一台': '八大第 1 台', '八大综合台': '八大綜合台', '公视': '公共電視台', '东森超视': '超視', 'TVBS亚洲': 'TVBS亞洲台', '博斯高球二台': '博斯高球 二台', '博斯運動一台': '博斯運動 一台', '博斯運動二台': '博斯運動 二台', '博斯無限二台': '博斯無限2台', '東森購物一台': '東森購物 1 台', '東森購物二台': '東森購物 2 台', '東森購物三台': '東森購物 3 台', '東森購物1台': '東森購物 1 台', '東森購物2台': '東森購物 2 台', '東森購物3台': '東森購物 3 台', 'Nick Jr. 兒童頻道': 'Nick Jr. 頻道', 'ARIRANG阿里郎頻道': '阿里郎電視台', 'DW德國之聲': '德國之聲亞洲台', 'FRANCE24 英文台': 'FRANCE 24', 'NHK WORLD-JAPAN': 'NHK新聞資訊台', 'SBN全球財經台': 'SBN全球財經', 'AXN台灣': 'AXN', 'Cinemax台灣': 'CINEMAX', 'HBO台灣': 'HBO', 'Discovery探索頻道台灣': 'Discovery', '原住民族電視台': '原住民頻道', '台灣原住民族電視台': '原住民頻道', '信吉衛視': '信吉電視台', '新唐人亞太電視台': '新唐人亞太台', '公視': '公共電視台', '民视': '民視', '台视': '台視', '中视': '中視', '华视': '華視', '中天娱乐': '中天娛樂台', '三立都会': '三立都會台', '三立新闻': '三立新聞台', '非凡新闻': '非凡新聞台', '非凡商业台': '非凡商業台', '寰宇新闻': '寰宇新聞台', '年代新闻': '年代新聞台', '东森新闻': '東森新聞台', '东森超视': '超視', '东森财经': '東森財經新聞台', '东森电影': '東森電影台', '东森综合': '東森綜合台', '东森洋片': '東森洋片台', '东森戏剧': '東森戲劇台', '民视新闻台': '民視新聞台', '民视台湾台': '民視台灣台', '民视第一台': '民視第一台', '中视菁采': '中視菁采台', '中视新闻': '中視新聞台', '华视新闻': '華視新聞資訊台', '台视新闻': '台視新聞台', '纬来日本': '緯來日本台', '纬来电影': '緯來電影台', '纬来体育': '緯來體育台', '纬来育乐': '緯來育樂台', '大爱1台': '大愛電視台', '大爱2台': '大愛二台', '大立电视台': '大立電視台', '番薯台': '台灣番薯電視台', '人间卫视': '人間衛視', '八大戏剧台': '八大戲劇台', 'DAZN体育1': 'DAZN 1', 'DAZN体育2': 'DAZN 2', 'Pet Club TV': '寵物俱樂部頻道', '凤凰中文': '鳳凰衛視中文台', '凤凰资讯': '鳳凰衛視資訊台', '美亚电影': '美亞電影台', '美亚电影台': '美亞電影台', '天映频道': '天映頻道', '澳视澳门': '澳視澳門台', '澳视卫星': '澳門衛星頻道', '澳门体育': '澳門體育頻道', '澳门综艺': '澳門綜藝頻道', '莲花卫视': '澳門蓮花衛視', 'RTHK TV 31': 'RTHK電視31', 'RTHK TV 32': 'RTHK電視32', 'RTHK TV 33': 'RTHK電視33', 'RTHK TV 34': 'RTHK電視34', 'RTHK TV 35': 'RTHK電視35', 'RTHK31': 'RTHK電視31', 'RTHK32': 'RTHK電視32', '港台電視31 (官方)': 'RTHK電視31', '港台電視32 (官方)': 'RTHK電視32', '港台电视31': 'RTHK電視31', '港台电视32': 'RTHK電視32'}
+ALIAS_REGION = {"三立台湾台": "台灣", "东森幼幼台": "台灣", "纬来体育台": "台灣", "纬来戏剧台": "台灣", "纬来日本台": "台灣", "纬来综合台": "台灣", "纬来育乐台": "台灣", "八大娱乐台": "台灣", "八大第一台": "台灣", "八大综合台": "台灣", "公视": "台灣", "东森超视": "台灣", "TVBS亚洲": "台灣", "博斯運動一台": "台灣", "博斯運動二台": "台灣", "博斯無限二台": "台灣", '大愛電視': '台灣', '好消息': '台灣', '好消息電視台': '台灣', '好消息2台': '台灣', 'TVBS新聞': '台灣', 'TVBS 歡樂台': '台灣', 'TVBS歡樂台': '台灣', '華視新聞': '台灣', '中視新聞': '台灣', '台視新聞': '台灣', '台視財經': '台灣', '三立新聞iNEWS': '台灣', '國會頻道1': '台灣', '國會頻道2': '台灣', '國會頻道1台': '台灣', '國會頻道2台': '台灣', 'SMART知識台': '台灣', 'Nice TV 靖天歡樂台': '台灣', 'Nice TV靖天歡樂台': '台灣', '靖洋卡通Nice Bingo': '台灣', 'KLT-靖天國際台': '台灣', '靖天映畫': '台灣', '博斯高球台': '台灣', '博斯高球二台': '台灣', '東森購物一台': '台灣', '東森購物二台': '台灣', '東森購物三台': '台灣', '東森購物1台': '台灣', '東森購物2台': '台灣', '東森購物3台': '台灣', 'Nick Jr. 兒童頻道': '台灣', 'ARIRANG阿里郎頻道': '台灣', 'DW德國之聲': '台灣', 'FRANCE24 英文台': '台灣', 'NHK WORLD-JAPAN': '台灣', 'SBN全球財經台': '台灣', 'AXN台灣': '台灣', 'Cinemax台灣': '台灣', 'HBO台灣': '台灣', 'Discovery探索頻道台灣': '台灣', '原住民族電視台': '台灣', '台灣原住民族電視台': '台灣', '信吉衛視': '台灣', '新唐人亞太電視台': '台灣', '公視': '台灣', '民视': '台灣', '台视': '台灣', '中视': '台灣', '华视': '台灣', '中天娱乐': '台灣', '三立都会': '台灣', '三立新闻': '台灣', '非凡新闻': '台灣', '非凡商业台': '台灣', '寰宇新闻': '台灣', '年代新闻': '台灣', '东森新闻': '台灣', '东森超视': '台灣', '东森财经': '台灣', '东森电影': '台灣', '东森综合': '台灣', '东森洋片': '台灣', '东森戏剧': '台灣', '民视新闻台': '台灣', '民视台湾台': '台灣', '民视第一台': '台灣', '中视菁采': '台灣', '中视新闻': '台灣', '华视新闻': '台灣', '台视新闻': '台灣', '纬来日本': '台灣', '纬来电影': '台灣', '纬来体育': '台灣', '纬来育乐': '台灣', '大爱1台': '台灣', '大爱2台': '台灣', '大立电视台': '台灣', '番薯台': '台灣', '人间卫视': '台灣', '八大戏剧台': '台灣', 'DAZN体育1': '台灣', 'DAZN体育2': '台灣', 'Pet Club TV': '香港', '凤凰中文': '香港', '凤凰资讯': '香港', '美亚电影': '香港', '美亚电影台': '香港', '天映频道': '香港', '澳视澳门': '澳門', '澳视卫星': '澳門', '澳门体育': '澳門', '澳门综艺': '澳門', '莲花卫视': '澳門', 'RTHK TV 31': '香港', 'RTHK TV 32': '香港', 'RTHK TV 33': '香港', 'RTHK TV 34': '香港', 'RTHK TV 35': '香港', 'RTHK31': '香港', 'RTHK32': '香港', '港台電視31 (官方)': '香港', '港台電視32 (官方)': '香港', '港台电视31': '香港', '港台电视32': '香港'}
 
 
 def strip_backup_suffix(name):
@@ -280,6 +316,64 @@ def canonical_name(region, name):
     return None
 
 
+# 中國大陸城市台隸屬省（名稱前加省名，如廣東東莞綜合新聞頻道）
+CN_CITY_PROVINCE = {
+    "安顺": "贵州", "白城": "吉林", "潮州": "广东", "赤峰": "内蒙古",
+    "楚雄": "云南", "滁州": "安徽", "东莞": "广东", "敦煌": "甘肃",
+    "广州": "广东", "哈尔滨": "黑龙江", "鹤壁": "河南", "和政": "甘肃",
+    "荆门": "湖北", "酒泉": "甘肃", "兰州": "甘肃", "凉山": "四川",
+    "南昌": "江西", "萍乡": "江西", "潜江": "湖北", "青岛": "山东",
+    "四平": "吉林", "通化": "吉林", "西安": "陕西", "徐州": "江苏",
+    "延边": "吉林", "宜昌": "湖北",
+}
+
+# 美國頻道名常見後綴/詞彙中文化（ABC/CBS 等台名保留，如 CBS新聞、ABC體育）
+US_NAME_RULES = [
+    (r"\bNews Live\b", "新聞直播"), (r"\bNews\b", "新聞"),
+    (r"\bSports\b", "體育"), (r"\bSport\b", "體育"),
+    (r"\bMovies\b", "電影"), (r"\bMovie\b", "電影"), (r"\bCinema\b", "電影"),
+    (r"\bMusic\b", "音樂"), (r"\bKids\b", "兒童"), (r"\bFamily\b", "家庭"),
+    (r"\bWeather\b", "天氣"), (r"\bBusiness\b", "財經"), (r"\bHistory\b", "歷史"),
+    (r"\bComedy\b", "喜劇"), (r"\bDrama\b", "劇集"), (r"\bCrime\b", "犯罪"),
+    (r"\bClassic\b", "經典"), (r"\bChannel\b", "頻道"), (r"\bNetwork\b", "電視網"),
+    (r"\bTelevision\b", "電視"), (r"\bLive\b", "直播"), (r"\bRadio\b", "電台"),
+    (r"\bTravel\b", "旅遊"), (r"\bFood\b", "美食"), (r"\bHealth\b", "健康"),
+    (r"\bScience\b", "科學"), (r"\bNature\b", "自然"), (r"\bAnimal Planet\b", "動物星球"),
+    (r"\bNational Geographic\b", "國家地理"), (r"\bDiscovery\b", "探索頻道"),
+    (r"\bUnited States\b", "美國"), (r"\bAmerica\b", "美國"), (r"\bWest\b", "西部"),
+    (r"\bEast\b", "東部"), (r"\bCity\b", "城市"), (r"\bGovernment\b", "政府"),
+    (r"\bPublic\b", "公共"), (r"\bLife\b", "生活"), (r"\bLove\b", "愛情"),
+    (r"\bAction\b", "動作"), (r"\bReality\b", "真人秀"), (r"\bShow\b", "節目"),
+]
+
+# 中國大陸聚合源名稱統一（CCTV/衛視）
+CN_ALIASES = {
+    "CCTV1": "CCTV-1综合", "CCTV-1": "CCTV-1综合", "CCTV2": "CCTV-2财经", "CCTV-2": "CCTV-2财经",
+    "CCTV3": "CCTV-3综艺", "CCTV-3": "CCTV-3综艺", "CCTV4": "CCTV-4中文国际", "CCTV-4": "CCTV-4中文国际",
+    "CCTV5": "CCTV-5体育", "CCTV-5": "CCTV-5体育", "CCTV5+": "CCTV-5+体育赛事", "CCTV-5+": "CCTV-5+体育赛事",
+    "CCTV6": "CCTV-6电影", "CCTV-6": "CCTV-6电影", "CCTV7": "CCTV-7国防军事", "CCTV-7": "CCTV-7国防军事",
+    "CCTV8": "CCTV-8电视剧", "CCTV-8": "CCTV-8电视剧", "CCTV9": "CCTV-9纪录", "CCTV-9": "CCTV-9纪录",
+    "CCTV10": "CCTV-10科教", "CCTV-10": "CCTV-10科教", "CCTV11": "CCTV-11戏曲", "CCTV-11": "CCTV-11戏曲",
+    "CCTV12": "CCTV-12社会与法", "CCTV-12": "CCTV-12社会与法", "CCTV13": "CCTV-13新闻", "CCTV-13": "CCTV-13新闻",
+    "CCTV14": "CCTV-14少儿", "CCTV-14": "CCTV-14少儿", "CCTV15": "CCTV-15音乐", "CCTV-15": "CCTV-15音乐",
+    "CCTV-15 音乐": "CCTV-15音乐", "CCTV16": "CCTV-16奥林匹克", "CCTV-16": "CCTV-16奥林匹克",
+    "CCTV17": "CCTV-17农业农村", "CCTV-17": "CCTV-17农业农村",
+    "CCTV4K": "CCTV-4K超高清", "CCTV8K": "CCTV-8K超高清",
+    "CETV1": "中国教育电视台1", "CETV2": "中国教育电视台2", "CETV3": "中国教育电视台3", "CETV4": "中国教育电视台4",
+    "风云剧场": "CCTV风云剧场", "兵器科技": "CCTV兵器科技", "第一剧场": "CCTV第一剧场",
+    "央视台球": "CCTV台球", "风云足球": "CCTV风云足球", "高尔夫网球": "CCTV高尔夫·网球",
+    "世界地理": "CCTV世界地理", "风云音乐": "CCTV风云音乐", "女性时尚": "CCTV女性时尚",
+    "怀旧剧场": "CCTV怀旧剧场", "央视文化精品": "CCTV文化精品", "卫生健康": "CCTV卫生健康",
+}
+
+def cn_canonical(name):
+    base = re.sub(r"\s*\(\d+[pi]\)$", "", strip_backup_suffix(name)).strip()
+    if base in CN_ALIASES:
+        return CN_ALIASES[base]
+    if base.endswith("卫视") or base in CN_NAME_MAP.values():
+        return base
+    return None
+
 def localize_name(info, region):
     head, sep, name = split_extinf(info)
     if not sep:
@@ -293,6 +387,11 @@ def localize_name(info, region):
     else:
         chinese = None
     if chinese:
+        if region == "中国大陆":
+            for city, province in CN_CITY_PROVINCE.items():
+                if chinese.startswith(city) and not chinese.startswith(province):
+                    chinese = province + chinese
+                    break
         canonical = canonical_name(region, chinese)
         if canonical:
             return head + sep + canonical
@@ -304,11 +403,23 @@ def localize_name(info, region):
     canonical = canonical_name(region, name)
     if canonical:
         return head + sep + canonical
+    if region == "中国大陆":
+        cn_name = cn_canonical(name)
+        if cn_name:
+            quality = re.search(r"\((\d+[pi])\)", name)
+            suffix = f" ({quality.group(1)})" if quality else ""
+            return head + sep + cn_name + suffix
     if region in ("香港", "台灣", "澳門"):
         name = name.replace(" [Geo-blocked]", "").replace(
             "[Not 24/7]", "[非24小時]"
         )
         info = head + sep + name
+    if region == "美國":
+        name = name.replace(" [Geo-blocked]", "").replace("[Not 24/7;Geo-blocked]", "[非24小時]").replace("[Not 24/7]", "[非24小時]")
+        for pattern, replacement in US_NAME_RULES:
+            name = re.sub(pattern, replacement, name)
+        name = re.sub(r"\s+", " ", name).strip()
+        return head + sep + name
     if region != "台灣":
         return info
     for english, chinese in NAME_MAP.items():
@@ -338,6 +449,10 @@ def channel_rank(item):
                 number = re.search(r"RTHK電視(\d+)", name)
                 return (0, rank, int(number.group(1)) if number else 0)
         return (0, 9, 0)
+    if region == "美國":
+        if re.match(r"^(ESPN|NBA TV|NBC\b|TNT\b|Fox 體育|Sky 體育|ABC\b)", name):
+            return (4, 0, 0)
+        return (4, 1, 0)
     if region == "台灣":
         base = strip_backup_suffix(name)
         return (1, TW_ORDER.index(base) if base in TW_ORDER else 500, 0)
@@ -358,7 +473,10 @@ def main():
             return
         key = channel_key(info, region)
         group = groups.setdefault(key, [])
-        if len(group) >= (3 if region in ("香港", "台灣", "澳門") else max_sources):
+        limit = 3 if region in ("香港", "台灣", "澳門") else max_sources
+        if key[1] in ("緯來體育台", "愛爾達體育1台", "愛爾達體育2台", "愛爾達體育3台"):
+            limit = 9
+        if len(group) >= limit:
             return
         seen_urls.add(stream_url)
         # Some players split EXTINF on the first comma, so a user-agent
@@ -383,6 +501,46 @@ def main():
     for region, name, tvg_id, urls in PINNED_CHANNELS:
         for stream_url in urls:
             add_entry(region, f'#EXTINF:-1 tvg-id="{tvg_id}" group-title="{region}",{name}', [], stream_url)
+
+    # Sky Sports（英國，NBA 在 Arena/Main Event；公開線只有 Action/Premier League，需 referrer/UA）
+    for sky_name, sky_url in [
+        ("Sky Sports Action", "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8"),
+        ("Sky Sports Premier League", "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8"),
+    ]:
+        add_entry("美國", f'#EXTINF:-1 group-title="美國",{sky_name}',
+                  ["#EXTVLCOPT:http-referrer=https://stmify.com/",
+                   "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"],
+                  sky_url)
+
+    for cn_url in CN_EXTRA_SOURCES:
+        try:
+            print(f"正在同步大陸聚合來源：{cn_url}")
+            cn_entries = parse_playlist(download(cn_url))
+            def cn_tag(entry):
+                match = re.search(r"\[(1080|720|576)\]", entry[0])
+                return int(match.group(1)) if match else 0
+            added = 0
+            for info, options, stream_url in sorted(cn_entries, key=cn_tag, reverse=True):
+                if stream_url.startswith("rtmp://") or ".flv" in stream_url:
+                    continue
+                raw_name = strip_backup_suffix(split_extinf(info)[2])
+                if raw_name in NAME_ALIASES and ALIAS_REGION.get(raw_name) == "台灣":
+                    before = len(seen_urls)
+                    add_entry("台灣", info, options, stream_url)
+                    added += len(seen_urls) - before
+                    continue
+                if cn_canonical(raw_name) is None:
+                    continue
+                tag = cn_tag((info, options, stream_url))
+                if tag and not re.search(r"\(\d+p\)$", raw_name):
+                    head, sep, _name = split_extinf(info)
+                    info = head + sep + raw_name + f" ({tag}p)"
+                before = len(seen_urls)
+                add_entry("中国大陆", info, options, stream_url)
+                added += len(seen_urls) - before
+            print(f"大陸聚合來源新增 {added} 條線路")
+        except Exception as error:
+            print(f"大陸聚合來源更新失敗，原有頻道不受影響：{error}")
 
     for region, url in SOURCES.items():
         print(f"正在更新：{region}")
@@ -427,6 +585,8 @@ def main():
                     region, canonical = "台灣", raw_name
                 if region is None or canonical in ("翡翠台", "明珠台", "HOY TV"):
                     continue
+                if canonical and ("靖天" in canonical or "博斯" in canonical):
+                    continue
                 before = len(seen_urls)
                 add_entry(region, info, options, stream_url)
                 added += len(seen_urls) - before
@@ -444,8 +604,17 @@ def main():
         if region in failed_regions:
             add_entry(region, info, options, stream_url)
 
+    def quality_rank(entry):
+        name = split_extinf(entry[0])[2]
+        if "4K" in name or "2160p" in name:
+            return 2160
+        match = re.search(r"\((\d+)p\)", name)
+        return int(match.group(1)) if match else 0
+
     playlist = ["#EXTM3U"]
     for (region, _key), entries in sorted(groups.items(), key=channel_rank):
+        if region == "中国大陆":
+            entries = sorted(entries, key=quality_rank, reverse=True)
         for index, (info, options, stream_url) in enumerate(entries):
             if index:
                 info = backup_info(info, index)
