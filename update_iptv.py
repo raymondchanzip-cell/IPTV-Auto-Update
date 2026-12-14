@@ -37,9 +37,9 @@ OUTPUT = Path("IPTV.m3u")
 # 固定保留的頻道線路：即使上游來源日後移除，自動更新時仍會寫入播放列表。
 PINNED_CHANNELS = [
     ("香港", "ViuTV", "ViuTV.hk", [
-        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
-        "http://r.jdshipin.com/TcKr2",
-        "https://hrtv.118138.xyz/hr/VklVVFY.m3u8",
+        "https://cdn.qd.je/163189/viu",
+        "http://cdn5.163189.xyz/163189/viu",
+        "https://cdn.hkdtmb.com/hls/99/index.m3u8",
     ]),
     ("香港", "Now新聞台", "NowNews.hk", [
         "http://cdn5.163189.xyz/163189/now",
@@ -79,6 +79,9 @@ PINNED_CHANNELS = [
 
 # Carson 實測不能看／沒聲音的線路，自動更新時一律剔除。
 BLOCKED_URLS = {
+    "https://hrtv.118138.xyz/hr/VklVVFY.m3u8",
+    "http://r.jdshipin.com/TcKr2",
+    "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
     "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
     "http://r.jdshipin.com/qClQf",
     "http://r.jdshipin.com/qrfbg",
