@@ -18,30 +18,31 @@ OUTPUT = Path("IPTV.m3u")
 # 固定保留的頻道線路：即使上游來源日後移除，自動更新時仍會寫入播放列表。
 PINNED_CHANNELS = [
     ("香港", "ViuTV", "ViuTV.hk", [
+        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
         "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
         "http://r.jdshipin.com/vSJvl",
         "http://r.jdshipin.com/TcKr2",
-        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
     ]),
     ("香港", "Now新聞台", "NowNews.hk", [
         "http://cdn5.163189.xyz/163189/now",
     ]),
     ("香港", "翡翠台", "Jade.hk", [
-        "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct",
-        "http://cdn5.163189.xyz/163189/hlfct",
+        "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3",
     ]),
     ("香港", "翡翠台北美版", "JadeNA.hk", [
         "http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1",
     ]),
     ("香港", "明珠台", "Pearl.hk", [
-        "https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8",
+        "http://122.152.202.33/s/81a8a44f/index.m3u8?id=23",
+    ]),
+    ("香港", "有線新聞台", "CableNews.hk", [
+        "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8",
     ]),
     ("香港", "無線新聞台", "TVBNews.hk", [
         "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
     ]),
     ("香港", "HOY TV", "HOYTV.hk", [
-        "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
-        "http://uc6.i-cable.com/live_freedirect/opentvhd001_h.live/playlist.m3u8",
+        "https://hoytv-live-stream.hoy.tv/ch77/index.m3u8",
     ]),
 ]
 
@@ -62,6 +63,13 @@ BLOCKED_URLS = {
     "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv",
     "http://cdn.163189.xyz/live/hoy/stream.m3u8",
     "http://cdn.163189.xyz/163189/now",
+    "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct",
+    "http://cdn5.163189.xyz/163189/hlfct",
+    "https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8",
+    "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
+    "http://uc6.i-cable.com/live_freedirect/opentvhd001_h.live/playlist.m3u8",
+    "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
+    "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4",
 }
 
 
@@ -100,7 +108,7 @@ def channel_key(info, region):
     """Group different qualities and HK aliases under one channel."""
     match = re.search(r'tvg-id="([^"]+)"', info, re.IGNORECASE)
     ident = match.group(1).strip().lower().split("@", 1)[0] if match else ""
-    name = info.rsplit(",", 1)[-1].strip().casefold()
+    name = split_extinf(info)[2].strip().casefold()
     name = re.sub(r"\s*\(備用\d+\)$", "", name)
     compact = re.sub(r"[\s_-]+", "", name)
     if region == "香港":
@@ -115,9 +123,24 @@ def channel_key(info, region):
     return (region, compact)
 
 
+def split_extinf(info):
+    """Split EXTINF metadata from the channel name at the first unquoted comma.
+
+    Attribute values such as http-user-agent may themselves contain commas;
+    splitting on the first comma would corrupt the visible channel name.
+    """
+    in_quotes = False
+    for index, char in enumerate(info):
+        if char == '"':
+            in_quotes = not in_quotes
+        elif char == "," and not in_quotes:
+            return info[:index], ",", info[index + 1:]
+    return info, "", ""
+
+
 def backup_info(info, index):
     """Suffix the visible channel name, not the stream URL or EXTINF metadata."""
-    head, sep, name = info.partition(",")
+    head, sep, name = split_extinf(info)
     if not sep:
         return info
     name = re.sub(r"\s*\(備用\d+\)$", "", name)
@@ -151,20 +174,88 @@ NAME_MAP = {
 }
 
 
+# 香港、台灣、澳門頻道中文名（按 tvg-id 對照，英文名改中文名）
+HK_TW_MO_NAME_MAP = {
+    # 香港
+    "HongKongInternationalBusinessChannel.hk": "HOY國際財經台",
+    "HOYInfotainment.hk": "HOY資訊台",
+    "AsianDrama.hk": "亞洲劇台",
+    "BSTV.hk": "BSTV香港財經台",
+    "CelestialMovies.hk": "天映頻道",
+    "MeiAhMovieChannel.hk": "美亞電影台",
+    "PetClubTV.hk": "寵物俱樂部頻道",
+    "PhoenixChineseChannel.hk": "鳳凰衛視中文台",
+    "PhoenixInfoNewsChannel.hk": "鳳凰衛視資訊台",
+    # 台灣
+    "AXNAsia.sg": "AXN台灣",
+    "BeautifulLifeTV.tw": "人生電視台",
+    "CGNTVChinese.tw": "CGNTV中文台",
+    "CinemaxAsia.sg": "Cinemax台灣",
+    "CTiVariety.tw": "中天綜合台",
+    "CTS.tw": "華視",
+    "CTSNews.tw": "華視新聞資訊台",
+    "DaAi1.tw": "大愛電視台",
+    "DaAi2.tw": "大愛二台",
+    "DaliTV.tw": "大立電視台",
+    "DiscoveryAsiaTaiwan.tw": "Discovery探索頻道台灣",
+    "EBCFinancialNews.tw": "東森財經新聞台",
+    "EBCForeignMovie.tw": "東森洋片台",
+    "EBCNews.tw": "東森新聞台",
+    "FTV.tw": "民視",
+    "FTVOne.tw": "民視第一台",
+    "Good2.tw": "好消息2台",
+    "GoodTV.tw": "好消息電視台",
+    "HakkaTV.tw": "客家電視台",
+    "HBOAsia.sg": "HBO台灣",
+    "IndigenousTV.tw": "原住民族電視台",
+    "NTDTVAsiaPacific.us": "新唐人亞太電視台",
+    "PTS3.tw": "公視3台",
+    "SETNews.tw": "三立新聞台",
+    "SJTV.tw": "信吉衛視",
+    "SupremeMasterTV.tw": "無上師電視台",
+    "TaiwanIndigenousTV.tw": "台灣原住民族電視台",
+    "TTV.tw": "台視",
+    "TTVNews.tw": "台視新聞台",
+    "TVBSNews.tw": "TVBS新聞台",
+    "TVBSAsia.tw": "TVBS亞洲台",
+    "WXTV.tw": "唯心電視台",
+    # 澳門
+    "CanalMacau.mo": "澳門葡文台",
+    "LotusTV.mo": "澳門蓮花衛視",
+    "TDMEntertainment.mo": "澳門綜藝頻道",
+    "TDMInformation.mo": "澳門資訊頻道",
+    "TDMOuMun.mo": "澳視澳門台",
+    "TDMSports.mo": "澳門體育頻道",
+    "TDMMacauSatellite.mo": "澳門衛星頻道",
+}
+
+
 def localize_name(info, region):
-    if region == "中国大陆":
-        match = re.search(r'tvg-id="([^"@]+)', info, re.IGNORECASE)
-        chinese = CN_NAME_MAP.get(match.group(1)) if match else None
-        if chinese:
-            head, sep, name = info.partition(",")
-            quality = re.search(r"\((?:\d+[pi]|4K|8K)\)", name)
-            suffix = f" {quality.group(0)}" if quality else ""
-            return head + sep + chinese + suffix
-        return info
-    if region != "台灣":
-        return info
-    head, sep, name = info.partition(",")
+    head, sep, name = split_extinf(info)
     if not sep:
+        return info
+    match = re.search(r'tvg-id="([^"@]+)', info, re.IGNORECASE)
+    tvg_id = match.group(1) if match else None
+    if region == "中国大陆":
+        chinese = CN_NAME_MAP.get(tvg_id) if tvg_id else None
+    elif region in ("香港", "台灣", "澳門"):
+        chinese = HK_TW_MO_NAME_MAP.get(tvg_id) if tvg_id else None
+    else:
+        chinese = None
+    if chinese:
+        quality = re.search(r"\((?:\d+[pi]|4K|8K)\)", name)
+        suffix = f" {quality.group(0)}" if quality else ""
+        if "[Geo-blocked]" in name:
+            suffix += " [地区限制]" if region == "中国大陆" else " [地區限制]"
+        if "[Not 24/7]" in name:
+            suffix += " [非24小时]" if region == "中国大陆" else " [非24小時]"
+        return head + sep + chinese + suffix
+    if region in ("香港", "台灣", "澳門"):
+        name = name.replace("[Geo-blocked]", "[地區限制]").replace(
+            "[Not 24/7]", "[非24小時]"
+        )
+        info = head + sep + name
+    if region != "台灣":
         return info
     for english, chinese in NAME_MAP.items():
         if name == english or name.startswith(english + " ("):
@@ -175,7 +266,7 @@ def localize_name(info, region):
 
 def channel_rank(item):
     (region, _key), entries = item
-    name = entries[0][0].rsplit(",", 1)[-1] if entries else ""
+    name = split_extinf(entries[0][0])[2] if entries else ""
     if region == "香港":
         order = [
             (r"^ViuTV", 0),
@@ -184,8 +275,8 @@ def channel_rank(item):
             (r"明珠台|Pearl|Golden Jade", 3),
             (r"無線新聞|无线新闻|TVB.*[Nn]ews", 4),
             (r"^HOY TV", 5),
-            (r"HOY International|Hong Kong International Business", 6),
-            (r"HOY Infotainment|HOY資訊|HOY资讯|HOY78", 7),
+            (r"HOY International|Hong Kong International Business|HOY國際", 6),
+            (r"HOY Infotainment|HOY資訊|HOY资讯|HOY78|有線新聞|有线新闻", 7),
             (r"RTHK|港台", 8),
         ]
         for pattern, rank in order:
@@ -212,6 +303,10 @@ def main():
         if len(group) >= max_sources:
             return
         seen_urls.add(stream_url)
+        # Some players split EXTINF on the first comma, so a user-agent
+        # attribute (which contains commas) corrupts the channel name.
+        # The #EXTVLCOPT option line still carries the user-agent.
+        info = re.sub(r'\s+http-user-agent="[^"]*"', "", info)
         entry = (localize_name(set_region(info, region), region), options, stream_url)
         if front:
             group.insert(0, entry)
