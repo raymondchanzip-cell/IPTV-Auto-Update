@@ -17,13 +17,52 @@ OUTPUT = Path("IPTV.m3u")
 
 # 固定保留的頻道線路：即使上游來源日後移除，自動更新時仍會寫入播放列表。
 PINNED_CHANNELS = [
-    ("香港", "ViuTV", [
+    ("香港", "ViuTV", "ViuTV.hk", [
         "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
         "http://r.jdshipin.com/vSJvl",
         "http://r.jdshipin.com/TcKr2",
         "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
     ]),
+    ("香港", "Now新聞台", "NowNews.hk", [
+        "http://cdn5.163189.xyz/163189/now",
+    ]),
+    ("香港", "翡翠台", "Jade.hk", [
+        "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct",
+        "http://cdn5.163189.xyz/163189/hlfct",
+    ]),
+    ("香港", "翡翠台北美版", "JadeNA.hk", [
+        "http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1",
+    ]),
+    ("香港", "明珠台", "Pearl.hk", [
+        "https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8",
+    ]),
+    ("香港", "無線新聞台", "TVBNews.hk", [
+        "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
+    ]),
+    ("香港", "HOY TV", "HOYTV.hk", [
+        "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
+        "http://uc6.i-cable.com/live_freedirect/opentvhd001_h.live/playlist.m3u8",
+    ]),
 ]
+
+# Carson 實測不能看／沒聲音的線路，自動更新時一律剔除。
+BLOCKED_URLS = {
+    "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
+    "http://r.jdshipin.com/qClQf",
+    "http://r.jdshipin.com/qrfbg",
+    "http://r.jdshipin.com/62WM7",
+    "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
+    "http://cdn6.163189.xyz/163189/fct4k",
+    "http://r.jdshipin.com/CkuBd",
+    "http://php.jdshipin.com/TVOD/iptv.php?id=wxxw",
+    "http://r.jdshipin.com/ZQ4kN",
+    "http://r.jdshipin.com/jUx8K",
+    "http://php.jdshipin.com/TVOD/iptv.php?id=mzt2",
+    "http://r.jdshipin.com/sFw4S",
+    "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv",
+    "http://cdn.163189.xyz/live/hoy/stream.m3u8",
+    "http://cdn.163189.xyz/163189/now",
+}
 
 
 def download(url):
@@ -133,6 +172,28 @@ def localize_name(info, region):
     return info
 
 
+
+def channel_rank(item):
+    (region, _key), entries = item
+    name = entries[0][0].rsplit(",", 1)[-1] if entries else ""
+    if region == "香港":
+        order = [
+            (r"^ViuTV", 0),
+            (r"Now|NOW", 1),
+            (r"翡翠台|Jade", 2),
+            (r"明珠台|Pearl|Golden Jade", 3),
+            (r"無線新聞|无线新闻|TVB.*[Nn]ews", 4),
+            (r"^HOY TV", 5),
+            (r"HOY International|Hong Kong International Business", 6),
+            (r"HOY Infotainment|HOY資訊|HOY资讯|HOY78", 7),
+            (r"RTHK|港台", 8),
+        ]
+        for pattern, rank in order:
+            if re.search(pattern, name):
+                return (0, rank)
+        return (0, 9)
+    return ({"台灣": 1, "澳門": 2, "中国大陆": 3, "美國": 4}.get(region, 5), 0)
+
 def main():
     previous = parse_playlist(OUTPUT.read_text(encoding="utf-8-sig")) if OUTPUT.exists() else []
     groups = {}
@@ -142,7 +203,7 @@ def main():
     max_sources = 4
 
     def add_entry(region, info, options, stream_url, front=False):
-        if region not in SOURCES or stream_url in seen_urls:
+        if region not in SOURCES or stream_url in seen_urls or stream_url in BLOCKED_URLS:
             return
         if re.search(r'tvg-country="(?:JP|KR)"', info, re.IGNORECASE):
             return
@@ -166,9 +227,9 @@ def main():
 
 
     # 固定線路優先寫入，確保 ViuTV 四條線路每次更新都保留。
-    for region, name, urls in PINNED_CHANNELS:
+    for region, name, tvg_id, urls in PINNED_CHANNELS:
         for stream_url in urls:
-            add_entry(region, f'#EXTINF:-1 tvg-id="ViuTV.hk" group-title="{region}",{name}', [], stream_url)
+            add_entry(region, f'#EXTINF:-1 tvg-id="{tvg_id}" group-title="{region}",{name}', [], stream_url)
 
     for region, url in SOURCES.items():
         print(f"正在更新：{region}")
@@ -209,7 +270,7 @@ def main():
             add_entry(region, info, options, stream_url)
 
     playlist = ["#EXTM3U"]
-    for (region, _key), entries in groups.items():
+    for (region, _key), entries in sorted(groups.items(), key=channel_rank):
         for index, (info, options, stream_url) in enumerate(entries):
             if index:
                 info = backup_info(info, index)
