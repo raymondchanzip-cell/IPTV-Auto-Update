@@ -15,6 +15,17 @@ HK_EXTRA_SOURCE = "https://raw.githubusercontent.com/ineed2underfit/hk-iptv/main
 
 OUTPUT = Path("IPTV.m3u")
 
+# 固定保留的頻道線路：即使上游來源日後移除，自動更新時仍會寫入播放列表。
+PINNED_CHANNELS = [
+    ("香港", "ViuTV", [
+        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+        "http://r.jdshipin.com/vSJvl",
+        "http://r.jdshipin.com/TcKr2",
+        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
+    ]),
+]
+
+
 def download(url):
     request = urllib.request.Request(
         url,
@@ -139,6 +150,12 @@ def main():
         region = region_match.group(1) if region_match else None
         if region == "香港" and re.search(r'tvg-id="Jade\.hk(?:@[^"]*)?"', info, re.IGNORECASE):
             add_entry(region, info, options, stream_url)
+
+
+    # 固定線路優先寫入，確保 ViuTV 四條線路每次更新都保留。
+    for region, name, urls in PINNED_CHANNELS:
+        for stream_url in urls:
+            add_entry(region, f'#EXTINF:-1 tvg-id="ViuTV.hk" group-title="{region}",{name}', [], stream_url)
 
     for region, url in SOURCES.items():
         print(f"正在更新：{region}")
