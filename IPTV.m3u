@@ -2,142 +2,410 @@
 #EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 #EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV (備用1)
-http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-#EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV (備用2)
-http://r.jdshipin.com/vSJvl
-#EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV (備用3)
 http://r.jdshipin.com/TcKr2
+#EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV (備用2)
+https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 #EXTINF:-1 tvg-id="NowNews.hk" group-title="香港",Now新聞台
 http://cdn5.163189.xyz/163189/now
-#EXTINF:-1 tvg-id="Jade.hk" group-title="香港",翡翠台
-http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
-#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/翡翠台.png",翡翠台 (備用1)
-http://r.jdshipin.com/n90gt
-#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/翡翠台.png",翡翠台 (備用2)
-http://r.jdshipin.com/GeWKr
 #EXTINF:-1 tvg-id="JadeNA.hk" group-title="香港",翡翠台北美版
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 #EXTINF:-1 tvg-id="Pearl.hk" group-title="香港",明珠台
-http://122.152.202.33/s/81a8a44f/index.m3u8?id=23
+https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
 #EXTINF:-1 tvg-id="TVBNews.hk" group-title="香港",無線新聞台
 https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 #EXTINF:-1 tvg-id="HOYTV.hk" group-title="香港",HOY TV
-https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
-#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="香港",HOY國際財經台 (1080p) [地區限制]
+http://media.fantv.hk/m3u8/archive/channel2_stream1.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="香港",HOY國際財經台
 https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
-#EXTINF:-1 tvg-id="CableNews.hk" group-title="香港",有線新聞台
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港",RTHK TV 31 (1080p) [地區限制]
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV32.hk@SD" tvg-logo="https://i.imgur.com/MXLuUoU.png" group-title="香港",RTHK TV 32 (1080p) [地區限制]
-https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV33.hk@SD" tvg-logo="https://i.imgur.com/2MProun.png" group-title="香港",RTHK TV 33 (1080p) [地區限制]
-https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV34.hk@SD" tvg-logo="https://i.imgur.com/Kq5A6Qn.png" group-title="香港",RTHK TV 34 (1080p) [地區限制]
-https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV35.hk@HD" tvg-logo="https://i.imgur.com/FQmNKDS.png" group-title="香港",RTHK TV 35 (1080p) [地區限制]
-https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
-#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/港台電視31 (官方).png",港台電視31 (官方)
-https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/index_2052_av-b.m3u8
-#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/港台電視32 (官方).png",港台電視32 (官方)
-https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/index_2052_av-b.m3u8
-#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/RTHK31.png",RTHK31
+#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/RTHK31.png",RTHK電視31
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
-#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/RTHK32.png",RTHK32
+#EXTINF:-1 tvg-name="港台电视31" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK31.png" group-title="香港",RTHK電視31 (備用1)
+https://cdn5.163189.xyz/live/rthk31/stream.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32.hk@SD" tvg-logo="https://i.imgur.com/MXLuUoU.png" group-title="香港",RTHK電視32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/港台電視32 (官方).png",RTHK電視32 (備用1)
+https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/index_2052_av-b.m3u8
+#EXTINF:-1 group-title="香港" logo="https://epg.112114.xyz/logo/RTHK32.png",RTHK電視32 (備用2)
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
-#EXTINF:-1 tvg-id="AsianDrama.hk@SD" tvg-logo="https://i.imgur.com/wqtN7mH.png" group-title="香港",亞洲劇台 (1080p)
+#EXTINF:-1 tvg-id="RTHKTV33.hk@SD" tvg-logo="https://i.imgur.com/2MProun.png" group-title="香港",RTHK電視33
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV34.hk@SD" tvg-logo="https://i.imgur.com/Kq5A6Qn.png" group-title="香港",RTHK電視34
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV35.hk@HD" tvg-logo="https://i.imgur.com/FQmNKDS.png" group-title="香港",RTHK電視35
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:-1 tvg-id="AsianDrama.hk@SD" tvg-logo="https://i.imgur.com/wqtN7mH.png" group-title="香港",亞洲劇台
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
-#EXTINF:-1 tvg-id="BSTV.hk@SD" tvg-logo="https://i.imgur.com/GVYSSgm.png" group-title="香港",BSTV香港財經台 (576p)
+#EXTINF:-1 tvg-id="BSTV.hk@SD" tvg-logo="https://i.imgur.com/GVYSSgm.png" group-title="香港",BSTV香港財經台
 http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
-#EXTINF:-1 tvg-id="CelestialMovies.hk@SD" tvg-logo="https://i.imgur.com/Mb5ssnu.png" group-title="香港",天映頻道 (576i)
+#EXTINF:-1 tvg-id="CelestialMovies.hk@SD" tvg-logo="https://i.imgur.com/Mb5ssnu.png" group-title="香港",天映頻道
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
-#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-logo="https://i.imgur.com/laGiFM1.png" group-title="香港",美亞電影台 (1080p)
+#EXTINF:-1 tvg-name="天映频道" tvg-logo="https://live.fanmingming.cn/tv/天映频道.png" group-title="香港",天映頻道 (備用1)
+http://php.jdshipin.com:8880/smt.php?id=Celestial
+#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-logo="https://i.imgur.com/laGiFM1.png" group-title="香港",美亞電影台
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-#EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="香港",寵物俱樂部頻道 (1080p)
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/meiyady.png" group-title="香港",美亞電影台 (備用1)
+https://live.tvfix.org/live/mydy/index.m3u8
+#EXTINF:-1 tvg-name="美亚电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/美亚电影.png" group-title="香港",美亞電影台 (備用2)
+http://iptv.4666888.xyz/iptv2A.php?id=30
+#EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="香港",寵物俱樂部頻道
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="香港",鳳凰衛視中文台 (720p)
+#EXTINF:-1 tvg-id="Pet Club TV" tvg-name="Pet Club TV" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live110_mobile.png" group-title="香港",寵物俱樂部頻道 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv110
+#EXTINF:-1 tvg-name=Pet Club TV tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/PetClubTV.png group-title="香港",寵物俱樂部頻道 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv110&token=xiatianshigou
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="香港",鳳凰衛視中文台
 http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
-#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk@SD" tvg-logo="https://i.imgur.com/mt4h3VO.png" group-title="香港",鳳凰衛視資訊台 (720p)
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰中文台.png" group-title="香港",鳳凰衛視中文台 (備用1)
+http://r.jdshipin.com/cCCzW
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk@SD" tvg-logo="https://i.imgur.com/mt4h3VO.png" group-title="香港",鳳凰衛視資訊台
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
-#EXTINF:-1 tvg-id="AXNAsia.sg@Taiwan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="台灣",AXN台灣 (1080p)
-http://125.227.210.55:4050/VideoInput/play.ts
-#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="台灣",人生電視台 (720p)
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="台灣",CGNTV中文台 (1080p)
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="台灣",Cinemax台灣 (1080p)
-http://125.227.210.55:1001/VideoInput/play.ts
-#EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="台灣",中天綜合台 (720p)
-http://23.237.10.66:16372
-#EXTINF:-1 tvg-id="CTS.tw@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/8/8a/CTS_Logo.png" group-title="台灣",華視 (1080p)
-rtmp://59.124.75.138:1935/sat/tv111
-#EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="台灣",華視新聞資訊台 [地區限制]
-http://seb.sason.top/sc/hsxw_fhd.m3u8
-#EXTINF:-1 tvg-id="DaAi1.tw@SD" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="台灣",大愛電視台 (720p)
-https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 tvg-id="DaAi2.tw@SD" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="台灣",大愛二台 (720p)
-https://pulltv2.wanfudaluye.com/live/tv2.m3u8
-#EXTINF:-1 tvg-id="DaliTV.tw@SD" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="台灣",大立電視台 (720p)
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" tvg-logo="https://i.imgur.com/foLICwL.png" group-title="台灣",Discovery探索頻道台灣 (1080p)
-http://125.227.210.55:1004/VideoInput/play.ts
-#EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="台灣",東森財經新聞台 (1080p) [非24小時]
-http://seb.sason.top/sc/dscjxw_fhd.m3u8
-#EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="台灣",東森洋片台
-http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="台灣",東森新聞台 (1080p) [非24小時]
-http://seb.sason.top/sc/dsxw_fhd.m3u8
-#EXTINF:-1 tvg-id="FTV.tw@SD" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="台灣",民視 (720p) [非24小時]
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰资讯台.png" group-title="香港",鳳凰衛視資訊台 (備用1)
+http://r.jdshipin.com/0Rp07
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰资讯台.png" group-title="香港",鳳凰衛視資訊台 (備用2)
+http://api.kkitv.itv888.vip:8080/streams/wzt3qbit80m/index.m3u8
+#EXTINF:-1 tvg-id="FTV.tw@SD" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="台灣",民視
 http://seb.sason.top/ptv/ftv.php?id=ms
-#EXTINF:-1 tvg-id="FTVOne.tw@SD" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="台灣",民視第一台 (720p) [非24小時]
-http://seb.sason.top/ptv/ftv.php?id=dy
-#EXTINF:-1 tvg-id="Good2.tw@SD" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="台灣",好消息2台 (720p)
-https://live.streamingfast.net/osmflivech2.m3u8
-#EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台灣",好消息電視台 (720p) [非24小時]
+#EXTINF:-1 tvg-id="民視" tvg-name="民視" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv002_mobile.png" group-title="台灣",民視 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv002
+#EXTINF:-1 tvg-id="民視" tvg-name="民視「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv002_mobile.png" group-title="台灣",民視 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live215
+#EXTINF:-1 tvg-id="TTV.tw@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="台灣",台視
+http://162.19.247.76:22222/live/taishi/index.m3u8
+#EXTINF:-1 tvg-name=台視 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/TTV.png group-title="台灣",台視 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv066&token=xiatianshigou
+#EXTINF:-1 tvg-id="人間衛視" tvg-name="人間衛視" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live008_mobile.png" group-title="台灣",人間衛視
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live008
+#EXTINF:-1 tvg-name="人间卫视" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/BLTV.png" group-title="台灣",人間衛視 (備用1)
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+#EXTINF:-1 tvg-id="中視" tvg-name="中視" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv040_mobile.png" group-title="台灣",中視
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv040
+#EXTINF:-1 tvg-name=中視 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CTV.png group-title="台灣",中視 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv040&token=xiatianshigou
+#EXTINF:-1 tvg-id="DaAi1.tw@SD" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="台灣",大愛電視台
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-id="大愛電視" tvg-name="大愛電視" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv007_mobile.png" group-title="台灣",大愛電視台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live007
+#EXTINF:-1 tvg-id="CTS.tw@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/8/8a/CTS_Logo.png" group-title="台灣",華視
+rtmp://59.124.75.138:1935/sat/tv111
+#EXTINF:-1 tvg-id="華視" tvg-name="華視" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv041_mobile.png" group-title="台灣",華視 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv041
+#EXTINF:-1 tvg-name=華視 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CTS.png group-title="台灣",華視 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv041&token=xiatianshigou
+#EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台灣",好消息衛星
 https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="好消息" tvg-name="好消息" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-ftv16_mobile.png" group-title="台灣",好消息衛星 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=litv-ftv16
+#EXTINF:-1 tvg-name=好消息 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoodTV1.png group-title="台灣",好消息衛星 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-ftv16&token=xiatianshigou
+#EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="台灣",原住民頻道
+http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="台灣",原住民頻道 (備用1)
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="原住民族電視台" tvg-name="原住民族電視台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live014_mobile.webp" group-title="台灣",原住民頻道 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv080
 #EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="台灣",客家電視台
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="台灣",HBO台灣 (1080p)
-http://125.227.210.55:1003/VideoInput/play.ts
-#EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="台灣",原住民族電視台 (720p)
-http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="台灣",新唐人亞太電視台
-https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="台灣",公視3台
-http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="SETNews.tw@SD" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="台灣",三立新聞台 (1080p) [地區限制]
+#EXTINF:-1 tvg-id="客家電視台" tvg-name="客家電視台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv043_mobile.png" group-title="台灣",客家電視台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv043
+#EXTINF:-1 tvg-name=客家電視台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Hakka.png group-title="台灣",客家電視台 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv043&token=xiatianshigou
+#EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" tvg-logo="https://i.imgur.com/foLICwL.png" group-title="台灣",Discovery
+http://125.227.210.55:1004/VideoInput/play.ts
+#EXTINF:-1 tvg-id="Nick Jr. 兒童頻道" tvg-name="Nick Jr. 兒童頻道" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live032.png" group-title="台灣",Nick Jr. 頻道
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live032
+#EXTINF:-1 tvg-id="三立都会" tvg-name="三立都会" group-title="台灣",三立都會台
+http://live4play.uk/livehttpplay?channel_id=20100
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" group-title="台灣",東森綜合台
+http://live4play.uk/livehttpplay?channel_id=20104
+#EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="台灣",中天綜合台
+http://23.237.10.66:16372
+#EXTINF:-1 tvg-id="東森購物二台" tvg-name="東森購物二台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live047_mobile.webp" group-title="台灣",東森購物 2 台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live049
+#EXTINF:-1 tvg-name=東森購物2台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/EBC11.png group-title="台灣",東森購物 2 台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv103&token=xiatianshigou
+#EXTINF:-1 tvg-id="中天娱乐" tvg-name="中天娱乐" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/CTI3.png" group-title="台灣",中天娛樂台
+https://gdfire2.67890123.cn:8088/live/ztxw201.m3u8
+#EXTINF:-1 tvg-name="八大戏剧" tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720155115252575_13.png" group-title="台灣",八大戲劇台
+http://61.221.215.25:8800/hls/39/index.m3u8
+#EXTINF:-1 tvg-id="TVBS歡樂台" tvg-name="TVBS歡樂台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv068_mobile.png" group-title="台灣",TVBS 歡樂台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv068
+#EXTINF:-1 tvg-id="東森購物三台" tvg-name="東森購物三台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live047_mobile.png" group-title="台灣",東森購物 3 台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live048
+#EXTINF:-1 tvg-name=東森購物3台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/EBC11.png group-title="台灣",東森購物 3 台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-etm3&token=xiatianshigou
+#EXTINF:-1 tvg-id="東森購物一台" tvg-name="東森購物一台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live047_mobile.png" group-title="台灣",東森購物 1 台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live047
+#EXTINF:-1 tvg-name=東森購物1台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/EBC11.png group-title="台灣",東森購物 1 台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv102&token=xiatianshigou
+#EXTINF:-1 tvg-id="年代新闻" tvg-name="年代新闻" group-title="台灣",年代新聞台
+http://198.16.100.186:8278/niandainews_twn/playlist.m3u8?tid=MBCB9184423891844238&ct=19249&tsum=ac0331d98099429b19c53fe6d20972ec
+#EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="台灣",東森新聞台
+http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="東森新聞台" tvg-name="東森新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-ftv14_mobile.png" group-title="台灣",東森新聞台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv152
+#EXTINF:-1 tvg-id="東森新聞台" tvg-name="東森新聞台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live114_mobile.png" group-title="台灣",東森新聞台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live114
+#EXTINF:-1 tvg-id="民視新聞台" tvg-name="民視新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-ftv13_mobile.png" group-title="台灣",民視新聞台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-ftv13
+#EXTINF:-1 tvg-id="民視新聞台" tvg-name="民視新聞台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-ftv13_mobile.png" group-title="台灣",民視新聞台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live413
+#EXTINF:-1 tvg-id="民視新聞台" tvg-name="民視新聞台「備用2」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-ftv13_pc.webp" group-title="台灣",民視新聞台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=media-live013
+#EXTINF:-1 tvg-id="SETNews.tw@SD" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="台灣",三立新聞台
 http://seb.sason.top/sc/sllive_fhd.m3u8
-#EXTINF:-1 tvg-id="SJTV.tw@SD" tvg-logo="https://i.imgur.com/PTsFn9B.png" group-title="台灣",信吉衛視
+#EXTINF:-1 tvg-id="三立新闻" tvg-name="三立新闻" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/三立新闻.png" group-title="台灣",三立新聞台 (備用1)
+http://live4play.uk/livehttpplay?channel_id=10126
+#EXTINF:-1 tvg-id="TVBSNews.tw@SD" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="台灣",TVBS新聞台
+http://seb.sason.top/sc/tvbsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="TVBS新聞" tvg-name="TVBS新聞" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_media-live072_mobile.png" group-title="台灣",TVBS新聞台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=media-live072
+#EXTINF:-1 tvg-id="TVBS新聞" tvg-name="TVBS新聞「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv072_mobile.png" group-title="台灣",TVBS新聞台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv072
+#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_media-live073_mobile.png" group-title="台灣",TVBS
+https://www.caonizuzong.cc.cd/4gtv?id=media-live073
+#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv073_mobile.png" group-title="台灣",TVBS (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv073
+#EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="台灣",東森財經新聞台
+http://seb.sason.top/sc/dscjxw_fhd.m3u8
+#EXTINF:-1 tvg-id="東森財經新聞台" tvg-name="東森財經新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv019_mobile.png" group-title="台灣",東森財經新聞台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv153
+#EXTINF:-1 tvg-id="東森財經新聞台" tvg-name="東森財經新聞台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live019_mobile.png" group-title="台灣",東森財經新聞台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live019
+#EXTINF:-1 tvg-name=非凡新聞台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Unique1.png group-title="台灣",非凡新聞台
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv010&token=xiatianshigou
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" group-title="台灣",東森電影台
+http://mytv.cdn.com.mp/live/dsdy/stream.m3u8
+#EXTINF:-1 tvg-id="东森综合" tvg-name="东森综合" group-title="台灣",東森電影台 (備用1)
+http://live4play.uk/livehttpplay?channel_id=20077
+#EXTINF:-1 tvg-id="纬来电影" tvg-name="纬来电影台" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/gangaotai/Weilai4.png" group-title="台灣",緯來電影台
+http://live4play.uk/livehttpplay?channel_id=20199
+#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="台灣",HBO
+http://125.227.210.55:1003/VideoInput/play.ts
+#EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="台灣",東森洋片台
+http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" group-title="台灣",東森洋片台 (備用1)
+http://live4play.uk/livehttpplay?channel_id=20080
+#EXTINF:-1 tvg-id="AXNAsia.sg@Taiwan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="台灣",AXN
+http://125.227.210.55:4050/VideoInput/play.ts
+#EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="台灣",CINEMAX
+http://125.227.210.55:1001/VideoInput/play.ts
+#EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧" group-title="台灣",東森戲劇台
+http://live4play.uk/livehttpplay?channel_id=20072
+#EXTINF:-1 tvg-id="NHK WORLD-JAPAN" tvg-name="NHK WORLD-JAPAN" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live168_mobile.png" group-title="台灣",NHK新聞資訊台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live168
+#EXTINF:-1 tvg-id="SJTV.tw@SD" tvg-logo="https://i.imgur.com/PTsFn9B.png" group-title="台灣",信吉電視台
 http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="台灣",無上師電視台 (720p)
-https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="台灣",台灣原住民族電視台 (720p)
-https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="TTV.tw@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="台灣",台視 (720p)
-http://162.19.247.76:22222/live/taishi/index.m3u8
+#EXTINF:-1 tvg-name=非凡商業台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Unique2.png group-title="台灣",非凡商業台
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv048&token=xiatianshigou
+#EXTINF:-1 tvg-id="鏡電視新聞台" tvg-name="鏡電視新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv075_mobile.png" group-title="台灣",鏡電視新聞台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv075
+#EXTINF:-1 tvg-id="SBN全球財經台" tvg-name="SBN全球財經台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live060_mobile.png" group-title="台灣",SBN全球財經
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live060
+#EXTINF:-1 tvg-id="DaAi2.tw@SD" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="台灣",大愛二台
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 tvg-id="大愛二台" tvg-name="大愛二台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live106_mobile.png" group-title="台灣",大愛二台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live106
+#EXTINF:-1 tvg-id="三立新聞iNEWS" tvg-name="三立新聞iNEWS" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live089_mobile.png" group-title="台灣",三立 iNEWS
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live089
+#EXTINF:-1 tvg-name=三立新聞iNEWS tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/SET3.png group-title="台灣",三立 iNEWS (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=iNEWS&token=xiatianshigou
+#EXTINF:-1 tvg-id="Good2.tw@SD" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="台灣",好消息二台
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="好消息2台" tvg-name="好消息2台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-ftv17_mobile.png" group-title="台灣",好消息二台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=litv-ftv17
+#EXTINF:-1 tvg-name=好消息2台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoodTV2.png group-title="台灣",好消息二台 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-ftv17&token=xiatianshigou
+#EXTINF:-1 tvg-id="寰宇新聞台" tvg-name="寰宇新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn14.png" group-title="台灣",寰宇新聞台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-longturn14
+#EXTINF:-1 tvg-id="寰宇新聞台" tvg-name="寰宇新聞台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn14.png" group-title="台灣",寰宇新聞台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live408
+#EXTINF:-1 tvg-name=寰宇新聞台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Global2.png group-title="台灣",寰宇新聞台 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-longturn14&token=xiatianshigou
+#EXTINF:-1 tvg-name="番薯台" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/fanshutv.png" group-title="台灣",台灣番薯電視台
+http://61.216.67.119:1935/TWHG/E1/chunklist_w705811302.m3u8
+#EXTINF:-1 tvg-id="DaliTV.tw@SD" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="台灣",大立電視台
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="國會頻道1" tvg-name="國會頻道1" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv084_mobile_0204.png" group-title="台灣",國會頻道 1
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv084
+#EXTINF:-1 tvg-name=國會頻道1台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/guohui1.png group-title="台灣",國會頻道 1 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv084&token=xiatianshigou
+#EXTINF:-1 tvg-id="國會頻道2" tvg-name="國會頻道2" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv085_mobile_0204.png" group-title="台灣",國會頻道 2
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv085
+#EXTINF:-1 tvg-name=國會頻道2台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/guohui2.png group-title="台灣",國會頻道 2 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv085&token=xiatianshigou
+#EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="台灣",唯心電視台
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="寰宇新聞台灣台" tvg-name="寰宇新聞台灣台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv156.png" group-title="台灣",寰宇新聞台灣台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv156
+#EXTINF:-1 tvg-name=寰宇新聞台灣台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Global3.png group-title="台灣",寰宇新聞台灣台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv156&token=xiatianshigou
+#EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="台灣",華視新聞資訊台
+http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="華視新聞" tvg-name="華視新聞" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv052_mobile.png" group-title="台灣",華視新聞資訊台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv052
+#EXTINF:-1 tvg-id="華視新聞" tvg-name="華視新聞「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv052_mobile.png" group-title="台灣",華視新聞資訊台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live452
+#EXTINF:-1 tvg-id="FTVOne.tw@SD" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="台灣",民視第一台
+http://seb.sason.top/ptv/ftv.php?id=dy
+#EXTINF:-1 tvg-id="民視第一台" tvg-name="民視第一台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv003_mobile.png" group-title="台灣",民視第一台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv003
+#EXTINF:-1 tvg-id="民視第一台" tvg-name="民視第一台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv003_mobile.png" group-title="台灣",民視第一台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live403
+#EXTINF:-1 tvg-id="民視台灣台" tvg-name="民視台灣台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv001_mobile.png" group-title="台灣",民視台灣台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv001
+#EXTINF:-1 tvg-id="民視台灣台" tvg-name="民視台灣台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv001_pc.webp" group-title="台灣",民視台灣台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=media-live001
+#EXTINF:-1 tvg-id="民視台灣台" tvg-name="民視台灣台「備用2」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv001_mobile.png" group-title="台灣",民視台灣台 (備用2)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live401
+#EXTINF:-1 tvg-id="中视菁采" tvg-name="中视菁采" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/CTV3.png" group-title="台灣",中視菁采台
+http://litv.zapi.us.kg/?id=4gtv-4gtv064
+#EXTINF:-1 tvg-id="中視新聞" tvg-name="中視新聞" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv074_mobile.png" group-title="台灣",中視新聞台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv074
+#EXTINF:-1 tvg-name=中視新聞 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CTV1.png group-title="台灣",中視新聞台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv074&token=xiatianshigou
+#EXTINF:-1 tvg-id="中视新闻" tvg-name="中视新闻" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/CTV1.png" group-title="台灣",中視新聞台 (備用2)
+http://198.16.100.186:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D3377711133777111&ct=19249&tsum=ffaee3fe7040c96643b3c7f12bf2de8d
 #EXTINF:-1 tvg-id="TTVNews.tw@SD" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="台灣",台視新聞台
 https://live.wcetv.com/hls/master-ttvnews.m3u8
-#EXTINF:-1 tvg-id="TVBSNews.tw@SD" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="台灣",TVBS新聞台 [地區限制]
-http://seb.sason.top/sc/tvbsxw_fhd.m3u8
-#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="台灣",TVBS亞洲台 (1080p)
+#EXTINF:-1 tvg-name=台視新聞 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/TTV2.png group-title="台灣",台視新聞台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv051&token=xiatianshigou
+#EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="台灣",台視新聞台 (備用2)
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name=台視財經 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/TTV3.png group-title="台灣",台視財經台
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv056&token=xiatianshigou
+#EXTINF:-1 group-title="台灣",Taiwan Plus
+https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
+#EXTINF:-1 tvg-name=SMART知識台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/smarttv.png group-title="台灣",SMART知識頻道
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang19&token=xiatianshigou
+#EXTINF:-1 tvg-id="DW德國之聲" tvg-name="DW德國之聲" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live071_mobile.png" group-title="台灣",德國之聲亞洲台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live071
+#EXTINF:-1 tvg-id="ARIRANG阿里郎頻道" tvg-name="ARIRANG阿里郎頻道" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv079_1_mobile.png" group-title="台灣",阿里郎電視台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv079
+#EXTINF:-1 tvg-name=ARIRANG阿里郎頻道 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/ArirangTV.png group-title="台灣",阿里郎電視台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv079&token=xiatianshigou
+#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="台灣",新唐人亞太台
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="新唐人亞太台" tvg-name="新唐人亞太台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live050_mobile.png" group-title="台灣",新唐人亞太台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live050
+#EXTINF:-1 tvg-id="FRANCE24 英文台" tvg-name="FRANCE24 英文台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv_mobile.png" group-title="台灣",FRANCE 24
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live146
+#EXTINF:-1 tvg-id="Nice TV 靖天歡樂台" tvg-name="Nice TV 靖天歡樂台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv054_mobile.png" group-title="台灣",NiceTV靖天歡樂台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv054
+#EXTINF:-1 tvg-name=Nice TV靖天歡樂台 tvg-logo=https://p-cdnstatic.svc.litv.tv/pics/logo_litv_4gtv-4gtv054_pc.png group-title="台灣",NiceTV靖天歡樂台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv054&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖天綜合台" tvg-name="靖天綜合台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv046_mobile.png" group-title="台灣",靖天綜合台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv046
+#EXTINF:-1 tvg-name=靖天綜合台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV1.png group-title="台灣",靖天綜合台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv046&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖洋卡通Nice Bingo" tvg-name="靖洋卡通Nice Bingo" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv057_mobile.png" group-title="台灣",靖洋卡通台Nice Bingo
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv057
+#EXTINF:-1 tvg-name=靖洋卡通台Nice Bingo tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/jy1.png group-title="台灣",靖洋卡通台Nice Bingo (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv057&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖天卡通台" tvg-name="靖天卡通台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv044_mobile.png" group-title="台灣",靖天卡通台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv044
+#EXTINF:-1 tvg-name=靖天卡通台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV7.png group-title="台灣",靖天卡通台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv044&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖天資訊台" tvg-name="靖天資訊台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv065_mobile.png" group-title="台灣",靖天資訊台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv065
+#EXTINF:-1 tvg-name=靖天資訊台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV2.png group-title="台灣",靖天資訊台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv065&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖天育樂台" tvg-name="靖天育樂台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv062_mobile.png" group-title="台灣",靖天育樂台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv062
+#EXTINF:-1 tvg-name=靖天育樂台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV5.png group-title="台灣",靖天育樂台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv062&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖天映畫" tvg-name="靖天映畫" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv055_mobile.png" group-title="台灣",靖天映畫台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv055
+#EXTINF:-1 tvg-name=靖天映畫 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV3.png group-title="台灣",靖天映畫台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv055&token=xiatianshigou
+#EXTINF:-1 tvg-id="KLT-靖天國際台" tvg-name="KLT-靖天國際台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv063_mobile.png" group-title="台灣",KLT 靖天國際台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv063
+#EXTINF:-1 tvg-name=KLT-靖天國際台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV10.png group-title="台灣",KLT 靖天國際台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv063&token=xiatianshigou
+#EXTINF:-1 tvg-id="靖天日本台" tvg-name="靖天日本台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv047_mobile.png" group-title="台灣",靖天日本台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv047
+#EXTINF:-1 tvg-name=靖天日本台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/GoldenTV6.png group-title="台灣",靖天日本台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv047&token=xiatianshigou
+#EXTINF:-1 tvg-id="亞洲旅遊台" tvg-name="亞洲旅遊台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn17_mobile.png" group-title="台灣",亞洲旅遊台
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv076
+#EXTINF:-1 tvg-id="亞洲旅遊台" tvg-name="亞洲旅遊台「備用」" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn17_mobile.png" group-title="台灣",亞洲旅遊台 (備用1)
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live417
+#EXTINF:-1 tvg-name=亞洲旅遊台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Asiatravel.png group-title="台灣",亞洲旅遊台 (備用2)
+https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv076&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯高球台" tvg-name="博斯高球台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn05_mobile.png" group-title="台灣",博斯高球 一台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang05
+#EXTINF:-1 tvg-name=博斯高球台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast3.png group-title="台灣",博斯高球 一台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang05&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯高球二台" tvg-name="博斯高球二台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-xinchuang06.png" group-title="台灣",博斯高球 二台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang06
+#EXTINF:-1 tvg-name=博斯高球二台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast4.png group-title="台灣",博斯高球 二台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang06&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯運動一台" tvg-name="博斯運動一台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn07_mobile.png" group-title="台灣",博斯運動 一台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang07
+#EXTINF:-1 tvg-name=博斯運動一台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast1.png group-title="台灣",博斯運動 一台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang07&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯運動二台" tvg-name="博斯運動二台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-xinchuang08.png" group-title="台灣",博斯運動 二台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang08
+#EXTINF:-1 tvg-name=博斯運動二台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast2.png group-title="台灣",博斯運動 二台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang08&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯網球台" tvg-name="博斯網球台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn09_mobile.png" group-title="台灣",博斯網球台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang09
+#EXTINF:-1 tvg-name=博斯網球台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast5.png group-title="台灣",博斯網球台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang09&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯魅力台" tvg-name="博斯魅力台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-xinchuang04.png" group-title="台灣",博斯魅力台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang04
+#EXTINF:-1 tvg-name=博斯魅力台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast6.png group-title="台灣",博斯魅力台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang04&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯無限台" tvg-name="博斯無限台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn10_mobile.png" group-title="台灣",博斯無限台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang10
+#EXTINF:-1 tvg-name=博斯無限台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast7.png group-title="台灣",博斯無限台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang10&token=xiatianshigou
+#EXTINF:-1 tvg-id="博斯無限二台" tvg-name="博斯無限二台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-xinchuang13.png" group-title="台灣",博斯無限2台
+https://www.caonizuzong.cc.cd/4gtv?id=litv-xinchuang13
+#EXTINF:-1 tvg-name=博斯無限二台 tvg-logo=https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/sportcast8.png group-title="台灣",博斯無限2台 (備用1)
+https://clawcloud.goiptv.de5.net/litv.php?id=litv-xinchuang13&token=xiatianshigou
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/ogo_4gtv_4gtv-live208_mobile.png" group-title="台灣",Love Nature
+https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live208
+#EXTINF:-1 group-title="台灣",Love Nature (備用1)
+https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="台灣",人生電視台
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="台灣",CGNTV中文台
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="台灣",公視3台
+http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="台灣",無上師電視台
+https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="台灣",TVBS亞洲台
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="台灣",唯心電視台 (480p)
-https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 tvg-id="CanalMacau.mo@SD" tvg-logo="https://i.imgur.com/oFPUZ97.png" group-title="澳門",澳門葡文台 (720p) [非24小時]
+#EXTINF:-1 tvg-id="CanalMacau.mo@SD" tvg-logo="https://i.imgur.com/oFPUZ97.png" group-title="澳門",澳門葡文台
 https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
-#EXTINF:-1 tvg-id="LotusTV.mo@SD" tvg-logo="https://i.imgur.com/7j8Lnog.png" group-title="澳門",澳門蓮花衛視 (720p)
+#EXTINF:-1 tvg-id="LotusTV.mo@SD" tvg-logo="https://i.imgur.com/7j8Lnog.png" group-title="澳門",澳門蓮花衛視
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
-#EXTINF:-1 tvg-id="TDMEntertainment.mo@SD" tvg-logo="https://i.imgur.com/7ml2bfx.png" group-title="澳門",澳門綜藝頻道 (720p)
+#EXTINF:-1 tvg-id="莲花卫视" tvg-name="莲花卫视" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Lotus.png" group-title="澳門",澳門蓮花衛視 (備用1)
+http://live-hls.macaulotustv.com/lotustv/macaulotustv.m3u8
+#EXTINF:-1 tvg-id="TDMEntertainment.mo@SD" tvg-logo="https://i.imgur.com/7ml2bfx.png" group-title="澳門",澳門綜藝頻道
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-#EXTINF:-1 tvg-id="TDMInformation.mo@SD" tvg-logo="https://i.imgur.com/h7HfsLx.png" group-title="澳門",澳門資訊頻道 (720p) [非24小時]
+#EXTINF:-1 tvg-name="澳门综艺" tvg-logo="https://live.fanmingming.cn/tv/澳门综艺.png" group-title="澳門",澳門綜藝頻道 (備用1)
+http://cdn6.163189.xyz/163189/amzy
+#EXTINF:-1 tvg-id="TDMInformation.mo@SD" tvg-logo="https://i.imgur.com/h7HfsLx.png" group-title="澳門",澳門資訊頻道
 https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
-#EXTINF:-1 tvg-id="TDMOuMun.mo@SD" tvg-logo="https://i.imgur.com/qDI3aMp.png" group-title="澳門",澳視澳門台 (720p)
+#EXTINF:-1 tvg-id="TDMOuMun.mo@SD" tvg-logo="https://i.imgur.com/qDI3aMp.png" group-title="澳門",澳視澳門台
 http://61.244.22.4/ch1/ch1.live/playlist.m3u8
-#EXTINF:-1 tvg-id="TDMSports.mo@SD" tvg-logo="https://i.imgur.com/AsWLf8S.png" group-title="澳門",澳門體育頻道 (720p)
+#EXTINF:-1 tvg-name="澳视澳门" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/澳视澳门.png" group-title="澳門",澳視澳門台 (備用1)
+http://r.jdshipin.com/n2YZI
+#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/gangaotai/Aoshi1.png" group-title="澳門",澳視澳門台 (備用2)
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=asam
+#EXTINF:-1 tvg-id="TDMSports.mo@SD" tvg-logo="https://i.imgur.com/AsWLf8S.png" group-title="澳門",澳門體育頻道
 https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
-#EXTINF:-1 tvg-id="TDMMacauSatellite.mo@SD" tvg-logo="https://i.imgur.com/iIfZsD6.png" group-title="澳門",澳門衛星頻道 (720p)
+#EXTINF:-1 tvg-name="澳门体育" tvg-logo="https://live.fanmingming.cn/tv/澳门体育.png" group-title="澳門",澳門體育頻道 (備用1)
+http://cdn6.163189.xyz/163189/amty
+#EXTINF:-1 tvg-id="TDMMacauSatellite.mo@SD" tvg-logo="https://i.imgur.com/iIfZsD6.png" group-title="澳門",澳門衛星頻道
 https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+#EXTINF:-1 tvg-name="澳视卫星" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/澳视卫星.png" group-title="澳門",澳門衛星頻道 (備用1)
+http://r.jdshipin.com/QFhCq
+#EXTINF:-1 tvg-name="澳视卫星" tvg-logo="https://live.fanmingming.cn/tv/澳视卫星.png" group-title="澳門",澳門衛星頻道 (備用2)
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=as
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="中国大陆",ABN中国 (720p)
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 #EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="中国大陆",Ando TV (1080p)
@@ -148,7 +416,7 @@ https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_a
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/anshun.jpg" group-title="中国大陆",安顺综合新闻频道
 https://hplayer1.juyun.tv/camera/154379194.m3u8
-#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="中国大陆",白城电视台 [地区限制]
+#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="中国大陆",白城电视台
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="中国大陆",北京卫视 [非24小时]
 http://ivi.bupt.edu.cn/hls/btv1.m3u8
@@ -176,7 +444,7 @@ http://74.91.26.218:82/live/cctv3hd.m3u8
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV5Plus.cn@SD" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="中国大陆",CCTV-5+体育赛事 (1080p)
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-#EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="中国大陆",CCTV-6电影 [地区限制]
+#EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="中国大陆",CCTV-6电影
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="中国大陆",CCTV-6电影 (1080p) (备用1)
 http://69.30.245.50/live/cctv6.m3u8
@@ -304,13 +572,13 @@ https://homeplushls.wns.live/hls/stream.m3u8
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="中国大陆",湖南娱乐频道
 http://192.151.150.154/live/hnyl.m3u8
-#EXTINF:-1 tvg-id="HunanNewsChannel.cn@SD" tvg-logo="https://static.tvtropes.org/pmwiki/pub/images/hunantv_logo.png" group-title="中国大陆",湖南新闻频道 [地区限制]
+#EXTINF:-1 tvg-id="HunanNewsChannel.cn@SD" tvg-logo="https://static.tvtropes.org/pmwiki/pub/images/hunantv_logo.png" group-title="中国大陆",湖南新闻频道
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
-#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="中国大陆",湖南政法频道 [地区限制]
+#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="中国大陆",湖南政法频道
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" group-title="中国大陆",湖南卫视 (2160p)
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="HunanWomensChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/csnxpd.jpg" group-title="中国大陆",湖南女性频道 [地区限制]
+#EXTINF:-1 tvg-id="HunanWomensChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/csnxpd.jpg" group-title="中国大陆",湖南女性频道
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8
 #EXTINF:-1 tvg-id="JiangsuCityChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jscs.jpg" group-title="中国大陆",江苏城市频道 (576p)
 http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
@@ -391,17 +659,17 @@ http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1
 http://125.210.152.18:9090/live/SDWSHD_H265.m3u8
 #EXTINF:-1 tvg-id="ShandongTV.cn@SD" tvg-logo="https://i.imgur.com/t3ICc4i.png" group-title="中国大陆",山东电视台 (1080p)
 http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8
-#EXTINF:-1 tvg-id="ShandongTVAgriculturalScienceChannel.cn@SD" tvg-logo="https://i.imgur.com/EY2zH06.png" group-title="中国大陆",山东农科频道 (406p) [地区限制]
+#EXTINF:-1 tvg-id="ShandongTVAgriculturalScienceChannel.cn@SD" tvg-logo="https://i.imgur.com/EY2zH06.png" group-title="中国大陆",山东农科频道 (406p)
 http://livealone302.iqilu.com/iqilu/nkpd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/ph7YKNa.png" group-title="中国大陆",山东少儿频道 (406p) [地区限制]
+#EXTINF:-1 tvg-id="ShandongTVChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/ph7YKNa.png" group-title="中国大陆",山东少儿频道 (406p)
 http://livealone302.iqilu.com/iqilu/sepd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVLifeChannel.cn@SD" tvg-logo="https://i.imgur.com/bWPiC14.png" group-title="中国大陆",山东生活频道 (1080p) [地区限制]
+#EXTINF:-1 tvg-id="ShandongTVLifeChannel.cn@SD" tvg-logo="https://i.imgur.com/bWPiC14.png" group-title="中国大陆",山东生活频道 (1080p)
 http://livealone302.iqilu.com/iqilu/shpd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVQiluChannel.cn@SD" tvg-logo="https://i.imgur.com/U9wNMmm.png" group-title="中国大陆",山东齐鲁频道 (1080p) [地区限制]
+#EXTINF:-1 tvg-id="ShandongTVQiluChannel.cn@SD" tvg-logo="https://i.imgur.com/U9wNMmm.png" group-title="中国大陆",山东齐鲁频道 (1080p)
 http://livealone302.iqilu.com/iqilu/qlpd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVSportsChannel.cn@SD" tvg-logo="https://i.imgur.com/zX4RxvG.png" group-title="中国大陆",山东体育频道 (1080p) [地区限制]
+#EXTINF:-1 tvg-id="ShandongTVSportsChannel.cn@SD" tvg-logo="https://i.imgur.com/zX4RxvG.png" group-title="中国大陆",山东体育频道 (1080p)
 http://livealone302.iqilu.com/iqilu/typd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVVarietyChannel.cn@SD" tvg-logo="https://i.imgur.com/a2XK8N9.png" group-title="中国大陆",山东综艺频道 (406p) [地区限制]
+#EXTINF:-1 tvg-id="ShandongTVVarietyChannel.cn@SD" tvg-logo="https://i.imgur.com/a2XK8N9.png" group-title="中国大陆",山东综艺频道 (406p)
 http://livealone302.iqilu.com/iqilu/zypd.m3u8
 #EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn@SD" tvg-logo="" group-title="中国大陆",深圳卫视 (2160p)
 https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
