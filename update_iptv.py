@@ -4,7 +4,7 @@ from pathlib import Path
 
 # IPTV 公開來源
 SOURCES = {
-    "中國大陸": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+    "中国大陆": "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "香港": "https://iptv-org.github.io/iptv/countries/hk.m3u",
     "澳門": "https://iptv-org.github.io/iptv/countries/mo.m3u",
     "台灣": "https://iptv-org.github.io/iptv/countries/tw.m3u",
@@ -94,6 +94,10 @@ def set_region(info, region):
     return re.sub(r'^(#EXTINF:[^ ,]+)', rf'\1 group-title="{region}"', info, count=1)
 
 
+
+# 中国大陆频道简体中文名（按 tvg-id 对照，拼音/英文名改简体中文）
+CN_NAME_MAP = {'ABNChina.us': 'ABN中国', 'AndoTV.cn': 'Ando TV', 'AngelTV.in': '天使电视中文', 'AnhuiTV.cn': '安徽卫视', 'AnshunComprehensiveNewsChannel.cn': '安顺综合新闻频道', 'BaichengTV.cn': '白城电视台', 'BeijingSatelliteTV.cn': '北京卫视', 'BingtuanSatelliteTV.cn': '兵团卫视', 'BreadTV.cn': 'Bread TV', 'BRTVKakuChildrensChannel.cn': '北京卡酷少儿', 'CCTVPlus1.cn': 'CCTV+1', 'CCTVPlus2.cn': 'CCTV+2', 'CCTV1.cn': 'CCTV-1综合', 'CCTV2.cn': 'CCTV-2财经', 'CCTV3.cn': 'CCTV-3综艺', 'CCTV4K.cn': 'CCTV-4K超高清', 'CCTV5Plus.cn': 'CCTV-5+体育赛事', 'CCTV6.cn': 'CCTV-6电影', 'CCTV7.cn': 'CCTV-7国防军事', 'CCTV8.cn': 'CCTV-8电视剧', 'CCTV8K.cn': 'CCTV-8K超高清', 'CCTV9.cn': 'CCTV-9纪录', 'CCTV10.cn': 'CCTV-10科教', 'CCTV11.cn': 'CCTV-11戏曲', 'CCTV12.cn': 'CCTV-12社会与法', 'CCTV13.cn': 'CCTV-13新闻', 'CCTV14.cn': 'CCTV-14少儿', 'CCTV15.cn': 'CCTV-15音乐', 'CCTV16.cn': 'CCTV-16奥林匹克', 'CCTV17.cn': 'CCTV-17农业农村', 'CCTVBilliards.cn': 'CCTV台球', 'CCTVCultureofQuality.cn': 'CCTV文化精品', 'CCTVGolfTennis.cn': 'CCTV高尔夫·网球', 'CCTVHealth.cn': 'CCTV卫生健康', 'CCTVNostalgiaTheater.cn': 'CCTV怀旧剧场', 'CCTVStormFootball.cn': 'CCTV风云足球', 'CCTVStormMusic.cn': 'CCTV风云音乐', 'CCTVStormTheater.cn': 'CCTV风云剧场', 'CCTVTheFirstTheater.cn': 'CCTV第一剧场', 'CCTVWeaponTechnology.cn': 'CCTV兵器科技', 'CCTVWomensFashion.cn': 'CCTV女性时尚', 'CCTVWorldGeography.cn': 'CCTV世界地理', 'CETV1.cn': '中国教育电视台1', 'CETV2.cn': '中国教育电视台2', 'CETV3.cn': '中国教育电视台3', 'ChaozhouPublicChannel.cn': '潮州公共频道', 'CHCAction.cn': 'CHC动作电影', 'CHCHomeTheater.cn': 'CHC家庭影院', 'ChifengComprehensiveNewsChanel.cn': '赤峰综合新闻频道', 'ChinaWeatherChannel.cn': '中国气象频道', 'ChuxiongNewsChannel.cn': '楚雄新闻频道', 'ChuzhouNewsChannel.cn': '滁州新闻频道', 'ChuzhouPublicChannel.cn': '滁州公共频道', 'ChuzhouScienceEducationChannel.cn': '滁州科教频道', 'CNDFilmDiscoveryChannel.cn': 'CND电影发现频道', 'CNDFilmMiddleSchoolChannel.cn': 'CND电影中学频道', 'DocumentaryHumanitiesChannel.cn': '人文纪录频道', 'DongguanComprehensiveNewsChannel.cn': '东莞综合新闻频道', 'DragonTVInternational.cn': '东方卫视国际频道', 'DunhuangTV.cn': '敦煌电视台', 'FengshangShoppingChannel.cn': '风尚购物频道', 'FujianChildrensChannel.cn': '福建少儿频道', 'FujianComprehensiveChannel.cn': '福建综合频道', 'FujianStraitsTV.cn': '海峡卫视', 'GoldenEagleCartoon.cn': '金鹰卡通', 'GuangdongSatelliteTV.cn': '广东卫视', 'GuangxiVarietyTravelChannel.cn': '广西综艺旅游频道', 'GuangzhouTV.cn': '广州电视台', 'GuizhouTV.cn': '贵州卫视', 'HarbinComprehensiveNewsChannel.cn': '哈尔滨综合新闻频道', 'HarbinMovieChannel.cn': '哈尔滨影视频道', 'HebeiTV.cn': '河北卫视', 'HebiNewsChannel.cn': '鹤壁新闻频道', 'HeilongjiangTV.cn': '黑龙江卫视', 'HezhengTV.cn': '和政电视台', 'HighChannelTV.cn': 'High Channel TV', 'HunanEconomyChannel.cn': '湖南经视频道', 'HunanEntertainmentChannel.cn': '湖南娱乐频道', 'HunanNewsChannel.cn': '湖南新闻频道', 'HunanPoliticsLawChannel.cn': '湖南政法频道', 'HunanTV.cn': '湖南卫视', 'HunanWomensChannel.cn': '湖南女性频道', 'JiangsuCityChannel.cn': '江苏城市频道', 'JiangsuEducationalChannel.cn': '江苏教育频道', 'JiangsuMovieChannel.cn': '江苏影视频道', 'JiangsuPublicNewsChannel.cn': '江苏公共·新闻频道', 'JiangsuSatelliteTV.cn': '江苏卫视', 'JiangsuSportsLeisureChannel.cn': '江苏体育休闲频道', 'JiangsuVarietyChannel.cn': '江苏综艺频道', 'JiangxiChildrensChannel.cn': '江西少儿频道', 'JiangxiCityChannel.cn': '江西都市频道', 'JiangxiEconomyLifeChannel.cn': '江西经济生活频道', 'JiangxiMovieChannel.cn': '江西影视频道', 'JiangxiPublicAgricultureChannel.cn': '江西公共·农业频道', 'JiangxiTV.cn': '江西卫视', 'JilinCityChannel.cn': '吉林都市频道', 'JilinLifestyleChannel.cn': '吉林生活频道', 'JilinMovieChannel.cn': '吉林影视频道', 'JilinRuralChannel.cn': '吉林乡村频道', 'JingmenComprehensiveNewsChannel.cn': '荆门综合新闻频道', 'JiuquanTVNewsComprehensiveChannel.cn': '酒泉新闻综合频道', 'KangbaTV.cn': '康巴卫视', 'LanzhouComprehensiveNewsChannel.cn': '兰州综合新闻频道', 'LanzhouCultureTourismChannel.cn': '兰州文化旅游频道', 'LiangshanTV.cn': '凉山电视台', 'LiaoningTV.cn': '辽宁卫视', 'NanchangNewsGeneralistChannel.cn': '南昌新闻综合频道', 'NeiMonggolTV2MongolianCultureChannel.cn': '内蒙古蒙古语文化频道', 'NeiMonggolTV.cn': '内蒙古卫视', 'NingxiaSatelliteChannel.cn': '宁夏卫视', 'PingxiangTVNewsChannel.cn': '萍乡新闻频道', 'QianjiangChannel.cn': '潜江频道', 'QinghaiTV.cn': '青海卫视', 'QTV1.cn': '青岛电视台1', 'QTV2.cn': '青岛电视台2', 'QTV3.cn': '青岛电视台3', 'QTV4.cn': '青岛电视台4', 'QTV5.cn': '青岛电视台5', 'QTV6.cn': '青岛电视台6', 'ShandongSatelliteTV.cn': '山东卫视', 'ShandongTV.cn': '山东电视台', 'ShandongTVAgriculturalScienceChannel.cn': '山东农科频道', 'ShandongTVChildrensChannel.cn': '山东少儿频道', 'ShandongTVLifeChannel.cn': '山东生活频道', 'ShandongTVQiluChannel.cn': '山东齐鲁频道', 'ShandongTVSportsChannel.cn': '山东体育频道', 'ShandongTVVarietyChannel.cn': '山东综艺频道', 'ShenzhenSatelliteTV.cn': '深圳卫视', 'ShuozhouNewsComprehensiveChannel.cn': '朔州新闻综合频道', 'SichuanSatelliteTV.cn': '四川卫视', 'SichuanTVWomenandChildrenChannel.cn': '四川妇女儿童频道', 'SipingTV.cn': '四平电视台', 'TianjinTV.cn': '天津卫视', 'TonghuaTV.cn': '通化电视台', 'TVBRICSChinese.cn': 'TV BRICS中文', 'VoATVChina.cn': '美国之音中文电视', 'XianBusinessInformationChannel.cn': '西安商务资讯频道', 'XianSilkRoadChannel.cn': '西安丝路频道', 'XiamenStarTVChina.cn': '厦门卫视', 'XinjiangTV1.cn': '新疆电视台1', 'XinjiangTV2.cn': '新疆电视台2', 'XinjiangTV3.cn': '新疆电视台3', 'XinjiangTV5.cn': '新疆电视台5', 'XinjiangTV8.cn': '新疆电视台8', 'XizangTVChinese.cn': '西藏卫视汉语频道', 'XizangTVTibetan.cn': '西藏卫视藏语频道', 'XuzhouEconomicLifeChannel.cn': '徐州经济生活频道', 'YanbianCineseComprehensiveChannel.cn': '延边汉语综合频道', 'YanbianSatelliteTV.cn': '延边卫视', 'YichangSanxiaGeneralChannel.cn': '宜昌三峡综合频道', 'YichangSanxiaTravelLifeChannel.cn': '宜昌三峡旅游生活频道', 'YouManCartoonChannel.cn': '优漫卡通', 'YunnanSatelliteTV.cn': '云南卫视', 'ZhejiangChildrensChannel.cn': '浙江少儿频道', 'ZhejiangEconomicChannel.cn': '浙江经济生活频道', 'ZhejiangEducationTechnologyChannel.cn': '浙江教育科技频道', 'ZhejiangInternationalChannel.cn': '浙江国际频道', 'ZhejiangMinshengLeisure.cn': '浙江民生休闲频道', 'ZhejiangSatelliteTV.cn': '浙江卫视'}
+
 NAME_MAP = {
     "Beijing Satellite TV": "北京衛視",
     "Anhui TV": "安徽衛視",
@@ -109,7 +113,16 @@ NAME_MAP = {
 
 
 def localize_name(info, region):
-    if region not in ("中國大陸", "台灣"):
+    if region == "中国大陆":
+        match = re.search(r'tvg-id="([^"@]+)', info, re.IGNORECASE)
+        chinese = CN_NAME_MAP.get(match.group(1)) if match else None
+        if chinese:
+            head, sep, name = info.partition(",")
+            quality = re.search(r"\((?:\d+[pi]|4K|8K)\)", name)
+            suffix = f" {quality.group(0)}" if quality else ""
+            return head + sep + chinese + suffix
+        return info
+    if region != "台灣":
         return info
     head, sep, name = info.partition(",")
     if not sep:
@@ -196,10 +209,12 @@ def main():
             add_entry(region, info, options, stream_url)
 
     playlist = ["#EXTM3U"]
-    for entries in groups.values():
+    for (region, _key), entries in groups.items():
         for index, (info, options, stream_url) in enumerate(entries):
             if index:
                 info = backup_info(info, index)
+                if region == "中国大陆":
+                    info = info.replace("備用", "备用")
             playlist.extend([info, *options, stream_url])
 
     if len(playlist) == 1:
