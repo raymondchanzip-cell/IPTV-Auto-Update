@@ -51,7 +51,11 @@ PINNED_CHANNELS = [
     ("香港", "翡翠台北美版", "JadeNA.hk", [
         "http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1",
     ]),
+    ("香港", "TVB Plus", "TVBPlus.hk", [
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv",
+    ]),
     ("香港", "無線新聞台", "TVBNews.hk", [
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv",
         "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
     ]),
     ("香港", "HOY TV", "HOYTV.hk", [
@@ -61,17 +65,8 @@ PINNED_CHANNELS = [
         "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8",
         "http://183.239.108.37:1698/hls/133/index.m3u8",
     ]),
-    ("台灣", "愛爾達體育1台", "ELTA1.tw", [
-        "http://198.16.64.10:8278/eltasport_twn/playlist.m3u8?tid=MB5B8133126081331260&ct=19225&tsum=5cb9d121709b107014d31cf856f3572e",
-        "https://stream1.freetv.fun/eltaai-er-da-ti-yu--1--wj-1.ctv",
-    ]),
-    ("台灣", "愛爾達體育2台", "ELTA2.tw", [
-        "http://198.16.64.10:8278/eltasport2_twn/playlist.m3u8?tid=MCDC5093685750936857&ct=19225&tsum=592e009b281ea2abc43b21768cb1bec0",
-        "https://stream1.freetv.fun/eltaai-er-da-ti-yu--2--wj-1.ctv",
-    ]),
-    ("台灣", "愛爾達體育3台", "ELTA3.tw", [
-        "http://198.16.64.10:8278/eltasport3_twn/playlist.m3u8?tid=MCDC5093685750936857&ct=19225&tsum=592e009b281ea2abc43b21768cb1bec0",
-        "https://stream1.freetv.fun/eltaai-er-da-ti-yu--3--wj-1.ctv",
+    ("台灣", "中天新聞台", "CTiNews.tw", [
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
     ]),
     ("澳門", "澳視澳門台", "TDMOuMun.mo", ["https://cdn.qd.je/163189/asam"]),
     ("澳門", "澳門綜藝頻道", "TDMEntertainment.mo", ["https://cdn.qd.je/163189/amzy"]),
@@ -470,6 +465,7 @@ def channel_rank(item):
             (r"Now|NOW", 1),
             (r"翡翠台|Jade", 2),
             (r"明珠台|Pearl|Golden Jade", 3),
+            (r"TVB Plus|TVBPlus", 3),
             (r"無線新聞|无线新闻|TVB.*[Nn]ews", 4),
             (r"^HOY TV", 5),
             (r"HOY International|Hong Kong International Business|HOY國際", 6),
@@ -501,6 +497,8 @@ def channel_rank(item):
         # 台灣新聞台 YouTube 線排在台灣分組最前面，名稱與原頻道相同
         if str(_key).startswith("__yt__"):
             return (1, -1, TW_ORDER.index(base) if base in TW_ORDER else 500)
+        if base == "中天新聞台":
+            return (1, 900, 0)
         return (1, TW_ORDER.index(base) if base in TW_ORDER else 500, 0)
     return ({"澳門": 2, "中国大陆": 3, "美國": 4}.get(region, 5), 0, 0)
 
@@ -519,16 +517,14 @@ def main():
             return
         if re.search(r'tvg-country="(?:JP|KR)"', info, re.IGNORECASE):
             return
-        # Carson 2026-12-15 指定刪除所有緯來頻道
-        if re.search(r"緯來|纬来|Videoland", split_extinf(info)[2], re.IGNORECASE):
+        # Carson 2026-12-15 指定刪除所有緯來頻道及愛爾達體育
+        if re.search(r"緯來|纬来|Videoland|愛爾達體育|爱尔达体育|ELTA.*Sport", split_extinf(info)[2], re.IGNORECASE):
             return
         key = key_override or channel_key(info, region)
         group = groups.setdefault(key, [])
         limit = 3 if region in ("香港", "台灣", "澳門") else max_sources
         if key[1] == "viutv.hk":
             limit = 4
-        if key[1] in ("愛爾達體育1台", "愛爾達體育2台", "愛爾達體育3台"):
-            limit = 9
         if len(group) >= limit:
             return
         seen_urls.add(stream_url)
