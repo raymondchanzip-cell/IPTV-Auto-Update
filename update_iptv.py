@@ -499,7 +499,13 @@ def channel_rank(item):
             return (1, -1, TW_ORDER.index(base) if base in TW_ORDER else 500)
         if base == "中天新聞台":
             return (1, 900, 0)
-        return (1, TW_ORDER.index(base) if base in TW_ORDER else 500, 0)
+        idx = TW_ORDER.index(base) if base in TW_ORDER else 500
+        # 台灣新聞台排在一起、綜合台排在一起，其餘按原清單順序
+        if "新聞" in base or "iNEWS" in base:
+            return (1, 0, idx)
+        if "綜合" in base:
+            return (1, 1, idx)
+        return (1, 2, idx)
     return ({"澳門": 2, "中国大陆": 3, "美國": 4}.get(region, 5), 0, 0)
 
 def main():
@@ -533,8 +539,8 @@ def main():
         # The #EXTVLCOPT option line still carries the user-agent.
         info = re.sub(r'\s+http-user-agent="[^"]*"', "", info)
         info = localize_name(set_region(info, region), region)
-        if region == "中国大陆":
-            # 部分播放器顯示 tvg-name 而非頻道名，同步為簡體中文名（含 CCTV 後綴）
+        if region in ("中国大陆", "香港", "台灣", "澳門"):
+            # 部分播放器顯示 tvg-name 而非頻道名，同步為顯示名（大陸簡體、港澳台繁體）
             display = split_extinf(info)[2].replace('"', "")
             if re.search(r'tvg-name="[^"]*"', info):
                 info = re.sub(r'tvg-name="[^"]*"', f'tvg-name="{display}"', info, count=1)
