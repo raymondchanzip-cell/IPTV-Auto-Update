@@ -516,12 +516,10 @@ def channel_rank(item):
             )
         else:
             brand_idx = idx
-        order_key = brand_idx * 1000 + idx
-        if "新聞" in base or "iNEWS" in base:
-            return (1, 0, order_key)
-        if "綜合" in base:
-            return (1, 1, order_key)
-        return (1, 2, order_key)
+        # 品牌優先：同品牌所有頻道（含新聞台、綜合台）排在一起，
+        # 品牌內主頻道先、新聞台後
+        is_news = 1 if ("新聞" in base or "iNEWS" in base) else 0
+        return (1, brand_idx, is_news * 1000 + idx)
     return ({"澳門": 2, "中国大陆": 3, "美國": 4}.get(region, 5), 0, 0)
 
 def main():
