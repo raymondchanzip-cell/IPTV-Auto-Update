@@ -532,7 +532,15 @@ def main():
         # attribute (which contains commas) corrupts the channel name.
         # The #EXTVLCOPT option line still carries the user-agent.
         info = re.sub(r'\s+http-user-agent="[^"]*"', "", info)
-        entry = (localize_name(set_region(info, region), region), options, stream_url)
+        info = localize_name(set_region(info, region), region)
+        if region == "中国大陆":
+            # 部分播放器顯示 tvg-name 而非頻道名，同步為簡體中文名（含 CCTV 後綴）
+            display = split_extinf(info)[2].replace('"', "")
+            if re.search(r'tvg-name="[^"]*"', info):
+                info = re.sub(r'tvg-name="[^"]*"', f'tvg-name="{display}"', info, count=1)
+            else:
+                info = re.sub(r"(#EXTINF:-1)", rf'\1 tvg-name="{display}"', info, count=1)
+        entry = (info, options, stream_url)
         if front:
             group.insert(0, entry)
         else:
