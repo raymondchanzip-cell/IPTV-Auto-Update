@@ -45,6 +45,9 @@ PINNED_CHANNELS = [
     ("香港", "Now新聞台", "NowNews.hk", [
         "http://cdn5.163189.xyz/163189/now",
     ]),
+    ("香港", "翡翠台", "Jade.hk", [
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv",
+    ]),
     ("香港", "翡翠台北美版", "JadeNA.hk", [
         "http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1",
     ]),
