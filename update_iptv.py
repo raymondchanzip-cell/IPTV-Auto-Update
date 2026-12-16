@@ -82,9 +82,12 @@ PINNED_CHANNELS = [
     ("台灣", "公共電視台", "公共電視台", ["http://211.72.174.95:8116/0.ts"]),
     ("台灣", "東森電影台", "東森電影台", ["https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8", "http://45.192.97.170:8880/play/153417.m3u8"]),
     ("台灣", "東森洋片台", "東森洋片台", ["https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8", "http://45.192.97.170:8880/play/153416.m3u8"]),
-    ("台灣", "八大綜合台", "八大綜合台", ["http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv039"]),
     ("台灣", "中天娛樂台", "中天娛樂台", ["http://61.221.215.25:8800/hls/47/index.m3u8"]),
     ("台灣", "HBO", "HBO", ["http://31.43.191.125:8080/restream/restream/34571"]),
+    # 2026-12-16 八大/三立替換（Carson 回報全看不到；雲端解碼+抓幀核實 logo）
+    ("台灣", "八大綜合台", "八大綜合台", ["https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8", "http://45.192.97.170:8880/play/153434.m3u8"]),
+    ("台灣", "八大娛樂台", "八大娛樂台", ["https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8"]),
+    ("台灣", "三立綜合台", "三立綜合台", ["https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8"]),
     ("澳門", "澳視澳門台", "TDMOuMun.mo", ["https://cdn.qd.je/163189/asam"]),
     ("澳門", "澳門綜藝頻道", "TDMEntertainment.mo", ["https://cdn.qd.je/163189/amzy"]),
     ("澳門", "澳門體育頻道", "TDMSports.mo", ["https://cdn.qd.je/163189/amty"]),
@@ -94,6 +97,19 @@ PINNED_CHANNELS = [
 
 # Carson 實測不能看／沒聲音的線路，自動更新時一律剔除。
 BLOCKED_URLS = {
+    "http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv039",
+    # 2026-12-16 八大/三立死線（Carson 看不到+雲端失敗）
+    "http://61.221.215.25:8800/hls/55/index.m3u8",
+    "https://smt.858.qzz.io/Smart.php?id=badafirst",
+    "http://61.221.215.25:8800/hls/56/index.m3u8",
+    "http://iptv12k.com:35461/live/8032022060101/452381/1283.m3u8",
+    "http://61.221.215.25:8800/hls/39/index.m3u8",
+    "https://smt.858.qzz.io/Smart.php?id=badadrama",
+    "https://cdn.iptv8k.top/dl/jrys.php?id=269&time=20240926215313&ip=111.229.253.40",
+    "http://iptv12k.com:35461/live/8032022060101/452381/1286.m3u8",
+    "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8",
+    "https://cdn.iptv8k.top/dl/jrys.php?id=273&time=20240926215313&ip=111.229.253.40",
+    "https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8",
     # 2026-12-16 台灣審批：404/連不上/超時死線刪除（403 官方線保留）
     "https://tv.iill.top/litv/4gtv-4gtv003",
     "https://tv.iill.top/litv/4gtv-4gtv001",
@@ -129,11 +145,9 @@ BLOCKED_URLS = {
     "http://live4play.uk/livehttpplay?channel_id=20078",
     "http://iptv12k.com:35461/live/test167/12345/1282.m3u8",
     "http://iptv12k.com:35461/live/8032022060101/452381/1282.m3u8",
-    "https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8",
     "http://iptv12k.com:35461/live/test167/12345/1283.m3u8",
     "http://iptv12k.com:35461/live/test167/12345/1284.m3u8",
     "http://iptv12k.com:35461/live/8032022060101/452381/1284.m3u8",
-    "https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8",
     "http://iptv12k.com:35461/live/8032022060101/452381/1281.m3u8",
     "http://iptv12k.com:35461/live/test167/12345/1281.m3u8",
     "http://31.43.191.125:8080/restream/restream/34806",
