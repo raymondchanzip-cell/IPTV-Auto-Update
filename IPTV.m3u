@@ -183,30 +183,22 @@ http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv152
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv152
 #EXTINF:-1 tvg-id="4gtv-4gtv153" tvg-name="東森財經新聞台" tvg-logo="https://epg.iill.top/logo/东森财经.png" group-title="台灣",東森財經新聞台
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv153
-#EXTINF:-1  tvg-name="八大第 1 台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="台灣",八大第 1 台
-http://61.221.215.25:8800/hls/55/index.m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="八大第 1 台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/八大第一.png" group-title="台灣",八大第 1 台 (備用1)
-https://smt.858.qzz.io/Smart.php?id=badafirst
 #EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台
-http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv039
-#EXTINF:-1  tvg-name="八大綜合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="台灣",八大綜合台 (備用1)
-http://61.221.215.25:8800/hls/56/index.m3u8
-#EXTINF:-1  tvg-name="八大綜合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="台灣",八大綜合台 (備用2)
-http://iptv12k.com:35461/live/8032022060101/452381/1283.m3u8
-#EXTINF:-1  tvg-name="八大戲劇台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="台灣",八大戲劇台
-http://61.221.215.25:8800/hls/39/index.m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="八大戲劇台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/八大戏剧.png" group-title="台灣",八大戲劇台 (備用1)
-https://smt.858.qzz.io/Smart.php?id=badadrama
-#EXTINF:-1  tvg-name="三立台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",三立台灣台
-https://cdn.iptv8k.top/dl/jrys.php?id=269&time=20240926215313&ip=111.229.253.40
-#EXTINF:-1  tvg-name="三立台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",三立台灣台 (備用1)
-http://iptv12k.com:35461/live/8032022060101/452381/1286.m3u8
+https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+#EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台 (備用1)
+http://45.192.97.170:8880/play/153434.m3u8
+#EXTINF:-1 tvg-id="1" tvg-name="八大綜合台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/八大综合.png" group-title="台灣",八大綜合台 (備用2)
+https://smt.858.qzz.io/Smart.php?id=badazhonghe
+#EXTINF:-1 tvg-name="八大娛樂台" tvg-id="八大娛樂台" group-title="台灣",八大娛樂台
+https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
+#EXTINF:-1 tvg-name="三立綜合台" tvg-id="三立綜合台" group-title="台灣",三立綜合台
+https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 #EXTINF:-1  tvg-name="三立新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",三立新聞台
-https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
+https://tv.iill.top/4gtv/229
 #EXTINF:-1  tvg-name="三立新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",三立新聞台 (備用1)
-https://cdn.iptv8k.top/dl/jrys.php?id=273&time=20240926215313&ip=111.229.253.40
+http://iptv12k.com:35461/live/test167/12345/1285.m3u8
 #EXTINF:-1  tvg-name="三立新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",三立新聞台 (備用2)
-https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+http://iptv12k.com:35461/live/8032022060101/452381/1285.m3u8
 #EXTINF:-1  tvg-name="超視" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E8%B6%85%E8%A7%86.png"  group-title="台灣",超視
 https://cdn.iptv8k.top/dl/jrys.php?id=216&time=20240926215313&ip=111.229.253.40
 #EXTINF:-1  tvg-name="超視" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E8%B6%85%E8%A7%86.png"  group-title="台灣",超視 (備用1)
