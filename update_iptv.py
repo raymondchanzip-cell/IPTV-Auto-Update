@@ -314,6 +314,31 @@ TW_BRANDS = ["民視", "台視", "中視", "華視", "東森", "三立", "八大
              "年代", "鏡電視", "新唐人", "亞洲", "國會", "原住民", "客家",
              "信吉", "唯心", "大立", "台灣番薯", "人間衛視", "超視", "壹電視"]
 
+US_ORDER = ["NBC", "CBS", "PBS", "ABC新聞", "Fox天氣", "WeatherNation天氣",
+            "NBA TV", "ESPN", "ESPN2", "ESPNU", "Fox體育1", "NHL電視網",
+            "Paramount電視網", "TBS"]
+US_PINNED = [
+    ("NBC", "https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8"),
+    ("NBC", "https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8"),
+    ("CBS", "https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8"),
+    ("CBS", "https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8"),
+    ("PBS", "https://pbs.lls.cdn.pbs.org/est/index.m3u8"),
+    ("PBS", "https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8"),
+    ("ABC新聞", "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"),
+    ("ABC新聞", "https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8"),
+    ("Fox天氣", "https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8"),
+    ("Fox天氣", "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8"),
+    ("WeatherNation天氣", "https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8"),
+    ("NBA TV", "http://23.237.104.106:8080/USA_NBA/index.m3u8"),
+    ("ESPN", "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"),
+    ("ESPN2", "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"),
+    ("ESPNU", "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"),
+    ("Fox體育1", "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"),
+    ("NHL電視網", "https://nhl-firetv.amagi.tv/playlist.m3u8"),
+    ("Paramount電視網", "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8"),
+    ("TBS", "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8"),
+]
+
 # 聚合來源/舊名稱 -> 統一頻道名；同台多條線路歸入同一組作備用
 NAME_ALIASES = {'大愛電視': '大愛電視台', '好消息': '好消息衛星', '好消息電視台': '好消息衛星', '好消息2台': '好消息二台', 'TVBS新聞': 'TVBS新聞台', 'TVBS 歡樂台': 'TVBS 歡樂台', 'TVBS歡樂台': 'TVBS 歡樂台', '華視新聞': '華視新聞資訊台', '中視新聞': '中視新聞台', '台視新聞': '台視新聞台', '台視財經': '台視財經台', '三立新聞iNEWS': '三立 iNEWS', '國會頻道1': '國會頻道 1', '國會頻道2': '國會頻道 2', '國會頻道1台': '國會頻道 1', '國會頻道2台': '國會頻道 2', 'SMART知識台': 'SMART知識頻道', 'Nice TV 靖天歡樂台': 'NiceTV靖天歡樂台', 'Nice TV靖天歡樂台': 'NiceTV靖天歡樂台', '靖洋卡通Nice Bingo': '靖洋卡通台Nice Bingo', 'KLT-靖天國際台': 'KLT 靖天國際台', '靖天映畫': '靖天映畫台', '博斯高球台': '博斯高球 一台', 'TVBS新闻': 'TVBS新聞台', '东森新闻': '東森新聞台', '东森财经新闻': '東森財經新聞台', '东森戏剧': '東森戲劇台', '东森洋片': '東森洋片台', '东森综合': '東森綜合台', '东森电影': '東森電影台', '三立新闻台': '三立新聞台', '台视新闻台': '台視新聞台', '公视台语台': '公視台語台', '民视第一台': '民視第一台', '民视新闻台': '民視新聞台', '民视台湾台': '民視台灣台', '中视新闻台': '中視新聞台', '八大戏剧': '八大戲劇台', '八大第一': '八大第 1 台', '八大综合': '八大綜合台', '寰宇新闻': '寰宇新聞台', '华视新闻': '華視新聞資訊台', '年代新闻': '年代新聞台', '非凡新闻': '非凡新聞台', '大爱电视': '大愛電視台', '人间卫视': '人間衛視', '纬来综合': '緯來綜合台', '纬来电影': '緯來電影台', '纬来日本': '緯來日本台', '纬来体育': '緯來體育台', '東森新聞': '東森新聞台', '東森財經新聞': '東森財經新聞台', 'Smart知識台': 'SMART知識頻道', '三立台湾台': '三立台灣台', '东森幼幼台': '東森幼幼台', '纬来体育台': '緯來體育台', '纬来戏剧台': '緯來戲劇台', '纬来日本台': '緯來日本台', '纬来综合台': '緯來綜合台', '纬来育乐台': '緯來育樂台', '八大娱乐台': '八大娛樂台', '八大第一台': '八大第 1 台', '八大综合台': '八大綜合台', '公视': '公共電視台', '东森超视': '超視', 'TVBS亚洲': 'TVBS亞洲台', '博斯高球二台': '博斯高球 二台', '博斯運動一台': '博斯運動 一台', '博斯運動二台': '博斯運動 二台', '博斯無限二台': '博斯無限2台', '東森購物一台': '東森購物 1 台', '東森購物二台': '東森購物 2 台', '東森購物三台': '東森購物 3 台', '東森購物1台': '東森購物 1 台', '東森購物2台': '東森購物 2 台', '東森購物3台': '東森購物 3 台', 'Nick Jr. 兒童頻道': 'Nick Jr. 頻道', 'ARIRANG阿里郎頻道': '阿里郎電視台', 'DW德國之聲': '德國之聲亞洲台', 'FRANCE24 英文台': 'FRANCE 24', 'NHK WORLD-JAPAN': 'NHK新聞資訊台', 'SBN全球財經台': 'SBN全球財經', 'AXN台灣': 'AXN', 'Cinemax台灣': 'CINEMAX', 'HBO台灣': 'HBO', 'Discovery探索頻道台灣': 'Discovery', '原住民族電視台': '原住民頻道', '台灣原住民族電視台': '原住民頻道', '信吉衛視': '信吉電視台', '新唐人亞太電視台': '新唐人亞太台', '公視': '公共電視台', '民视': '民視', '台视': '台視', '中视': '中視', '华视': '華視', '中天娱乐': '中天娛樂台', '三立都会': '三立都會台', '三立新闻': '三立新聞台', '非凡新闻': '非凡新聞台', '非凡商业台': '非凡商業台', '寰宇新闻': '寰宇新聞台', '年代新闻': '年代新聞台', '东森新闻': '東森新聞台', '东森超视': '超視', '东森财经': '東森財經新聞台', '东森电影': '東森電影台', '东森综合': '東森綜合台', '东森洋片': '東森洋片台', '东森戏剧': '東森戲劇台', '民视新闻台': '民視新聞台', '民视台湾台': '民視台灣台', '民视第一台': '民視第一台', '中视菁采': '中視菁采台', '中视新闻': '中視新聞台', '华视新闻': '華視新聞資訊台', '台视新闻': '台視新聞台', '纬来日本': '緯來日本台', '纬来电影': '緯來電影台', '纬来体育': '緯來體育台', '纬来育乐': '緯來育樂台', '大爱1台': '大愛電視台', '大爱2台': '大愛二台', '大立电视台': '大立電視台', '番薯台': '台灣番薯電視台', '人间卫视': '人間衛視', '八大戏剧台': '八大戲劇台', 'DAZN体育1': 'DAZN 1', 'DAZN体育2': 'DAZN 2', 'Pet Club TV': '寵物俱樂部頻道', '凤凰中文': '鳳凰衛視中文台', '凤凰资讯': '鳳凰衛視資訊台', '美亚电影': '美亞電影台', '美亚电影台': '美亞電影台', '天映频道': '天映頻道', '澳视澳门': '澳視澳門台', '澳视卫星': '澳門衛星頻道', '澳门体育': '澳門體育頻道', '澳门综艺': '澳門綜藝頻道', '莲花卫视': '澳門蓮花衛視', 'RTHK TV 31': 'RTHK電視31', 'RTHK TV 32': 'RTHK電視32', 'RTHK TV 33': 'RTHK電視33', 'RTHK TV 34': 'RTHK電視34', 'RTHK TV 35': 'RTHK電視35', 'RTHK31': 'RTHK電視31', 'RTHK32': 'RTHK電視32', '港台電視31 (官方)': 'RTHK電視31', '港台電視32 (官方)': 'RTHK電視32', '港台电视31': 'RTHK電視31', '港台电视32': 'RTHK電視32'}
 ALIAS_REGION = {"TVBS新闻": "台灣", "东森新闻": "台灣", "东森财经新闻": "台灣", "东森戏剧": "台灣", "东森洋片": "台灣", "东森综合": "台灣", "东森电影": "台灣", "三立新闻台": "台灣", "台视新闻台": "台灣", "公视台语台": "台灣", "民视第一台": "台灣", "民视新闻台": "台灣", "民视台湾台": "台灣", "中视新闻台": "台灣", "八大戏剧": "台灣", "八大第一": "台灣", "八大综合": "台灣", "寰宇新闻": "台灣", "华视新闻": "台灣", "年代新闻": "台灣", "非凡新闻": "台灣", "大爱电视": "台灣", "人间卫视": "台灣", "纬来综合": "台灣", "纬来电影": "台灣", "纬来日本": "台灣", "纬来体育": "台灣", "東森新聞": "台灣", "東森財經新聞": "台灣", "Smart知識台": "台灣", "三立台湾台": "台灣", "东森幼幼台": "台灣", "纬来体育台": "台灣", "纬来戏剧台": "台灣", "纬来日本台": "台灣", "纬来综合台": "台灣", "纬来育乐台": "台灣", "八大娱乐台": "台灣", "八大第一台": "台灣", "八大综合台": "台灣", "公视": "台灣", "东森超视": "台灣", "TVBS亚洲": "台灣", "博斯運動一台": "台灣", "博斯運動二台": "台灣", "博斯無限二台": "台灣", '大愛電視': '台灣', '好消息': '台灣', '好消息電視台': '台灣', '好消息2台': '台灣', 'TVBS新聞': '台灣', 'TVBS 歡樂台': '台灣', 'TVBS歡樂台': '台灣', '華視新聞': '台灣', '中視新聞': '台灣', '台視新聞': '台灣', '台視財經': '台灣', '三立新聞iNEWS': '台灣', '國會頻道1': '台灣', '國會頻道2': '台灣', '國會頻道1台': '台灣', '國會頻道2台': '台灣', 'SMART知識台': '台灣', 'Nice TV 靖天歡樂台': '台灣', 'Nice TV靖天歡樂台': '台灣', '靖洋卡通Nice Bingo': '台灣', 'KLT-靖天國際台': '台灣', '靖天映畫': '台灣', '博斯高球台': '台灣', '博斯高球二台': '台灣', '東森購物一台': '台灣', '東森購物二台': '台灣', '東森購物三台': '台灣', '東森購物1台': '台灣', '東森購物2台': '台灣', '東森購物3台': '台灣', 'Nick Jr. 兒童頻道': '台灣', 'ARIRANG阿里郎頻道': '台灣', 'DW德國之聲': '台灣', 'FRANCE24 英文台': '台灣', 'NHK WORLD-JAPAN': '台灣', 'SBN全球財經台': '台灣', 'AXN台灣': '台灣', 'Cinemax台灣': '台灣', 'HBO台灣': '台灣', 'Discovery探索頻道台灣': '台灣', '原住民族電視台': '台灣', '台灣原住民族電視台': '台灣', '信吉衛視': '台灣', '新唐人亞太電視台': '台灣', '公視': '台灣', '民视': '台灣', '台视': '台灣', '中视': '台灣', '华视': '台灣', '中天娱乐': '台灣', '三立都会': '台灣', '三立新闻': '台灣', '非凡新闻': '台灣', '非凡商业台': '台灣', '寰宇新闻': '台灣', '年代新闻': '台灣', '东森新闻': '台灣', '东森超视': '台灣', '东森财经': '台灣', '东森电影': '台灣', '东森综合': '台灣', '东森洋片': '台灣', '东森戏剧': '台灣', '民视新闻台': '台灣', '民视台湾台': '台灣', '民视第一台': '台灣', '中视菁采': '台灣', '中视新闻': '台灣', '华视新闻': '台灣', '台视新闻': '台灣', '纬来日本': '台灣', '纬来电影': '台灣', '纬来体育': '台灣', '纬来育乐': '台灣', '大爱1台': '台灣', '大爱2台': '台灣', '大立电视台': '台灣', '番薯台': '台灣', '人间卫视': '台灣', '八大戏剧台': '台灣', 'DAZN体育1': '台灣', 'DAZN体育2': '台灣', 'Pet Club TV': '香港', '凤凰中文': '香港', '凤凰资讯': '香港', '美亚电影': '香港', '美亚电影台': '香港', '天映频道': '香港', '澳视澳门': '澳門', '澳视卫星': '澳門', '澳门体育': '澳門', '澳门综艺': '澳門', '莲花卫视': '澳門', 'RTHK TV 31': '香港', 'RTHK TV 32': '香港', 'RTHK TV 33': '香港', 'RTHK TV 34': '香港', 'RTHK TV 35': '香港', 'RTHK31': '香港', 'RTHK32': '香港', '港台電視31 (官方)': '香港', '港台電視32 (官方)': '香港', '港台电视31': '香港', '港台电视32': '香港'}
@@ -495,9 +520,8 @@ def channel_rank(item):
             return (3, int(match.group(1)) * 2 + (1 if match.group(2) else 0), 0)
         return (3, 500, 0)
     if region == "美國":
-        if re.match(r"^(ESPN|NBA TV|NBC\b|TNT\b|Fox 體育|Sky 體育|ABC\b)", name):
-            return (4, 0, 0)
-        return (4, 1, 0)
+        base = strip_backup_suffix(name)
+        return (4, US_ORDER.index(base) if base in US_ORDER else 500, 0)
     if region == "台灣":
         base = strip_backup_suffix(name)
         # 台灣新聞台 YouTube 線排在台灣分組最前面，名稱與原頻道相同
@@ -539,6 +563,9 @@ def main():
             return
         # Carson 2026-12-15 指定刪除所有緯來頻道及愛爾達體育
         if re.search(r"緯來|纬来|Videoland|愛爾達體育|爱尔达体育|ELTA.*Sport", split_extinf(info)[2], re.IGNORECASE):
+            return
+        # Carson 2026-12-16：美國頻道全部刪除，只留嚴格實測通過的主流台白名單
+        if region == "美國" and not (key_override and str(key_override[1]).startswith("__us__")):
             return
         key = key_override or channel_key(info, region)
         group = groups.setdefault(key, [])
@@ -593,15 +620,11 @@ def main():
         add_entry("台灣", f'#EXTINF:-1 group-title="台灣",{yt_name}', [], yt_url,
                   key_override=("台灣", f"__yt__{yt_name}"))
 
-    # Sky Sports（英國，NBA 在 Arena/Main Event；公開線只有 Action/Premier League，需 referrer/UA）
-    for sky_name, sky_url in [
-        ("Sky Sports Action", "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8"),
-        ("Sky Sports Premier League", "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8"),
-    ]:
-        add_entry("美國", f'#EXTINF:-1 group-title="美國",{sky_name}',
-                  ["#EXTVLCOPT:http-referrer=https://stmify.com/",
-                   "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"],
-                  sky_url)
+    # 美國主流台白名單（2026-12-16 嚴格審批：89 條候選雲端 ffprobe 實測，
+    # 只留解碼有畫面有聲音者；CNN/Fox News/HBO/FX/HGTV 等雲端 404/403 不加）
+    for us_name, us_url in US_PINNED:
+        add_entry("美國", f'#EXTINF:-1 group-title="美國",{us_name}', [], us_url,
+                  key_override=("美國", f"__us__{us_name}"))
 
     for cn_url in CN_EXTRA_SOURCES:
         try:
