@@ -97,8 +97,8 @@ http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=3
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv001
 #EXTINF:-1  tvg-name="民視台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",民視台灣台 (備用1)
 http://62.210.89.250:24696/?id=0e4faf8bcfff6a08
-#EXTINF:-1 tvg-id="1" tvg-name="民視台灣台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/民视台湾台.png" group-title="台灣",民視台灣台 (備用2)
-http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv001
+#EXTINF:-1  tvg-name="民視台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",民視台灣台 (備用2)
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=3
 #EXTINF:-1  tvg-name="民視新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",民視新聞台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 #EXTINF:-1  tvg-name="民視新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",民視新聞台 (備用1)
