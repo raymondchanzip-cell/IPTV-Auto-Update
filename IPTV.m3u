@@ -96,7 +96,7 @@ http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=3
 #EXTINF:-1 tvg-name="民視台灣台" tvg-id="民視台灣台" group-title="台灣",民視台灣台
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv001
 #EXTINF:-1  tvg-name="民視台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",民視台灣台 (備用1)
-http://ktpremium.world:2095/live/80996723/20332/918589.ts
+http://62.210.89.250:24696/?id=0e4faf8bcfff6a08
 #EXTINF:-1  tvg-name="民視台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",民視台灣台 (備用2)
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=3
 #EXTINF:-1  tvg-name="民視新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",民視新聞台
@@ -187,18 +187,22 @@ http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv152
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv152
 #EXTINF:-1 tvg-id="4gtv-4gtv153" tvg-name="東森財經新聞台" tvg-logo="https://epg.iill.top/logo/东森财经.png" group-title="台灣",東森財經新聞台
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv153
+#EXTINF:-1  tvg-name="八大第 1 台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="台灣",八大第 1 台
+http://45.192.97.170:8880/play/339440.m3u8
 #EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台
 https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台 (備用1)
 http://45.192.97.170:8880/play/153434.m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="八大綜合台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/八大综合.png" group-title="台灣",八大綜合台 (備用2)
-https://smt.858.qzz.io/Smart.php?id=badazhonghe
+#EXTINF:-1  tvg-name="八大綜合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="台灣",八大綜合台 (備用2)
+http://62.210.89.250:24696/?id=cad8daf5e71c9657
 #EXTINF:-1  tvg-name="八大戲劇台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="台灣",八大戲劇台
 http://62.210.89.250:24696/?id=2879d592d7a5fe35
 #EXTINF:-1 tvg-name="八大娛樂台" tvg-id="八大娛樂台" group-title="台灣",八大娛樂台
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 #EXTINF:-1  tvg-name="八大娛樂台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="台灣",八大娛樂台 (備用1)
 http://62.210.89.250:24696/?id=2ca3df55a33c421d
+#EXTINF:-1  tvg-name="八大娛樂台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="台灣",八大娛樂台 (備用2)
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=3
 #EXTINF:-1  tvg-name="三立台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",三立台灣台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=3
 #EXTINF:-1  tvg-name="三立台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",三立台灣台 (備用1)
