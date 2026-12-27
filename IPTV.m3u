@@ -129,10 +129,10 @@ http://211.72.174.95:8112/0.ts
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv056
 #EXTINF:-1  tvg-name="台視新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",台視新聞台
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-#EXTINF:-1 tvg-id="3" tvg-name="台視新聞台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/台视新闻台.png" group-title="台灣",台視新聞台 (備用1)
+#EXTINF:-1 tvg-name="台視新聞台" tvg-id="TTVNews.tw@SD" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="台灣",台視新聞台 (備用1)
+https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="3" tvg-name="台視新聞台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/台视新闻台.png" group-title="台灣",台視新聞台 (備用2)
 http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv051
-#EXTINF:-1 tvg-id="4" tvg-name="台視新聞台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/台视新闻台.png" group-title="台灣",台視新聞台 (備用2)
-http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv051
 #EXTINF:-1 tvg-name="人間衛視" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/BLTV.png" group-title="台灣",人間衛視
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 #EXTINF:-1 tvg-name="中視" tvg-id="中視" group-title="台灣",中視
@@ -199,8 +199,6 @@ http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv152
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv152
 #EXTINF:-1 tvg-id="4gtv-4gtv153" tvg-name="東森財經新聞台" tvg-logo="https://epg.iill.top/logo/东森财经.png" group-title="台灣",東森財經新聞台
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv153
-#EXTINF:-1  tvg-name="八大第 1 台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="台灣",八大第 1 台
-https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
 #EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台
 https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台 (備用1)
@@ -849,7 +847,7 @@ http://175.24.134.198:1234/923287211
 http://183.11.239.36:808/hls/78/index.m3u8
 #EXTINF:-1  tvg-name="中国教育电视台3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV3.png"  group-title="中国大陆",中国教育电视台3
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=s067jF&tk=FgM0vQMejxvG
-#EXTINF:-1 tvg-name="中国教育电视台3" tvg-id="CETV3.cn@SD" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="中国大陆",中国教育电视台3 (备用1)
+#EXTINF:-1  tvg-name="中国教育电视台3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV3.png"  group-title="中国大陆",中国教育电视台3 (备用1)
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1  tvg-name="中国教育电视台4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="中国大陆",中国教育电视台4
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
