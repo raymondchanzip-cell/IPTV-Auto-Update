@@ -109,10 +109,10 @@ https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
 https://smt.858.qzz.io/Smart.php?id=lunghuajingdian_twn
 #EXTINF:-1 tvg-name="民視台灣台" tvg-id="民視台灣台" group-title="台灣",民視台灣台
 http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv001
-#EXTINF:-1  tvg-name="民視台灣台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="台灣",民視台灣台 (備用1)
-http://70.39.201.210/gatt/?id=gat%3A%3Aftv-tw
-#EXTINF:-1 tvg-id="1" tvg-name="民視台灣台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/民视台湾台.png" group-title="台灣",民視台灣台 (備用2)
+#EXTINF:-1 tvg-id="1" tvg-name="民視台灣台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/民视台湾台.png" group-title="台灣",民視台灣台 (備用1)
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv001
+#EXTINF:-1 tvg-id="2" tvg-name="民視台灣台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/民视台湾台.png" group-title="台灣",民視台灣台 (備用2)
+http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv001
 #EXTINF:-1  tvg-name="民視新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",民視新聞台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 #EXTINF:-1  tvg-name="民視新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",民視新聞台 (備用1)
@@ -168,7 +168,7 @@ http://211.72.174.95:8116/0.ts
 #EXTINF:-1  tvg-name="公共電視台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AC%E8%A7%86.png"  group-title="台灣",公共電視台 (備用1)
 https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 #EXTINF:-1  tvg-name="公共電視台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AC%E8%A7%86.png"  group-title="台灣",公共電視台 (備用2)
-http://70.39.201.210/gatt/?id=gat%3A%3Apts
+http://125.123.66.145:8767/hsj_35654892a1.m3u8
 #EXTINF:-1 tvg-name="好消息衛星" tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台灣",好消息衛星
 https://live.streamingfast.net/osmflivech1.m3u8
 #EXTINF:-1 tvg-id="litv-ftv16" tvg-name="好消息衛星" tvg-logo="https://epg.iill.top/logo/好消息.png" group-title="台灣",好消息衛星 (備用1)
@@ -203,14 +203,10 @@ http://ezc.xtvantsc.xyz/litv.php?id=4gtv-4gtv153
 https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1 tvg-name="八大綜合台" tvg-id="八大綜合台" group-title="台灣",八大綜合台 (備用1)
 http://45.192.97.170:8880/play/153434.m3u8
-#EXTINF:-1  tvg-name="八大綜合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="台灣",八大綜合台 (備用2)
-http://70.39.201.210/gatt/?id=gat%3A%3Agtv-metro
-#EXTINF:-1  tvg-name="八大戲劇台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="台灣",八大戲劇台
-http://70.39.201.210/gatt/?id=gat%3A%3Agtv-drama
+#EXTINF:-1 tvg-id="1" tvg-name="八大綜合台" tvg-logo="https://gitee.com/yuanzl77/TVBox-logo/raw/main/png/八大综合.png" group-title="台灣",八大綜合台 (備用2)
+https://smt.858.qzz.io/Smart.php?id=badazhonghe
 #EXTINF:-1 tvg-name="八大娛樂台" tvg-id="八大娛樂台" group-title="台灣",八大娛樂台
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
-#EXTINF:-1  tvg-name="八大娛樂台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="台灣",八大娛樂台 (備用1)
-http://70.39.201.210/gatt/?id=gat%3A%3Agtv-yule
 #EXTINF:-1 tvg-name="三立綜合台" tvg-id="三立綜合台" group-title="台灣",三立綜合台
 https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 #EXTINF:-1  tvg-name="三立新聞台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="台灣",三立新聞台
@@ -881,8 +877,6 @@ http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=xianggangweishi
 https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
 #EXTINF:-1  tvg-name="香港卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png"  group-title="中国大陆",香港卫视 (备用2)
 https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
-#EXTINF:-1  tvg-name="香港卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png"  group-title="中国大陆",香港卫视 (备用3)
-http://8.134.101.151/hks
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="中国大陆",康巴卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225660/index.m3u8
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="中国大陆",康巴卫视 (备用1)
