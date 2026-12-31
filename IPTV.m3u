@@ -281,6 +281,8 @@ http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-name="EBC Variety" tvg-id="EBCVariety.tw@SD" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="台灣",EBC Variety
 http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
+#EXTINF:-1 tvg-name="MTV (Taiwan)" tvg-id="MTV.tw@SD" tvg-logo="https://i.imgur.com/b9rvTjr.png" group-title="台灣",MTV (Taiwan)
+http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 #EXTINF:-1 tvg-name="無上師電視台" tvg-id="SupremeMasterTV.tw@SD" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="台灣",無上師電視台
 https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 tvg-name="中天新聞台" tvg-id="CTiNews.tw" group-title="台灣",中天新聞台
