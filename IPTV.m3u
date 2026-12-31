@@ -447,6 +447,12 @@ http://107.150.60.122/live/cctv8k.m3u8
 http://198.204.228.26/live/cctv8k.m3u8
 #EXTINF:-1  tvg-name="CCTV8K超高清" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png"  group-title="中国大陆",CCTV8K超高清 (备用3)
 http://104.152.209.49:8181/720p/cctv8k.m3u8
+#EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-id="HunanTV.cn" group-title="中国大陆",湖南卫视 (1080p)
+http://192.151.150.154/live/hnws4k.m3u8
+#EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-id="HunanTV.cn" group-title="中国大陆",湖南卫视 (1080p) (备用1)
+http://222.223.41.27:8888/hls/27/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-id="HunanTV.cn" group-title="中国大陆",湖南卫视 (1080p) (备用2)
+http://107.150.60.122/live/hnwshd.m3u8
 #EXTINF:-1 tvg-name="北京卫视 (1080p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png" group-title="中国大陆" response-time="37ms",北京卫视 (1080p)
 http://101.66.198.104:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="北京卫视 (1080p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png" group-title="中国大陆" response-time="120ms",北京卫视 (1080p) (备用1)
@@ -455,14 +461,6 @@ http://173.208.212.130:8181/720p/bjwshd.m3u8
 http://192.151.150.154/live/bjwshd.m3u8
 #EXTINF:-1 tvg-name="北京卫视 (576p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png" group-title="中国大陆" response-time="39ms",北京卫视 (576p) (备用3)
 http://124.228.160.201:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png" group-title="中国大陆" response-time="43ms",湖南卫视 (1080p)
-http://101.66.199.59:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png" group-title="中国大陆" response-time="61ms",湖南卫视 (1080p) (备用1)
-http://101.66.198.104:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="湖南卫视 (576p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png" group-title="中国大陆" response-time="41ms",湖南卫视 (576p) (备用2)
-http://112.99.193.34:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视 (576p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png" group-title="中国大陆" response-time="120ms",湖南卫视 (576p) (备用3)
-http://124.90.45.52:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视 (1080p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png" group-title="中国大陆" response-time="120ms",东方卫视 (1080p)
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
 #EXTINF:-1 tvg-name="东方卫视 (1080p)" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png" group-title="中国大陆" response-time="120ms",东方卫视 (1080p) (备用1)
