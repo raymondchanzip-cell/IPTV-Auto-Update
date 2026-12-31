@@ -89,7 +89,7 @@ PINNED_CHANNELS = [
     ("台灣", "八大娛樂台", "八大娛樂台", ["https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8"]),
     ("台灣", "三立綜合台", "三立綜合台", ["https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8"]),
     # 2026-12-31 湖南卫视替換（舊線全刪；無真4K公開線，主線實測1080p logo核實）
-    ("中国大陆", "湖南卫视 (1080p)", "HunanTV.cn", ["http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8", "http://192.151.150.154/live/hnws4k.m3u8", "http://107.150.60.122/live/hnwshd.m3u8"]),
+    ("中国大陆", "湖南卫视 (1080p)", "HunanTV.cn", ["http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd", "http://192.151.150.154/live/hnws4k.m3u8", "http://107.150.60.122/live/hnwshd.m3u8"]),
     # 2026-12-31 五衛視替換（舊線全刪；無真4K公開線，實測1080p logo核實）
     ("中国大陆", "江苏卫视 (1080p)", "江苏卫视", ["http://74.91.26.218:82/live/jswshd.m3u8", "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd", "http://218.104.239.114:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0"]),
     ("中国大陆", "东方卫视 (1080p)", "东方卫视", ["http://74.91.26.218:82/live/dfwshd.m3u8", "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd", "http://204.12.221.218:8181/3m1080p/dfwshd.m3u8"]),
@@ -667,7 +667,7 @@ def main():
             return
         # Carson 2026-12-31：湖南卫视只留實測替換線，其餘全刪
         if re.search(r"湖南[卫衛]视|HunanTV\.cn", info) and stream_url not in {
-            "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+            "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd",
             "http://192.151.150.154/live/hnws4k.m3u8",
             "http://107.150.60.122/live/hnwshd.m3u8",
         }:
