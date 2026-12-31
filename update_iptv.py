@@ -88,6 +88,8 @@ PINNED_CHANNELS = [
     ("台灣", "八大綜合台", "八大綜合台", ["https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8", "http://45.192.97.170:8880/play/153434.m3u8"]),
     ("台灣", "八大娛樂台", "八大娛樂台", ["https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8"]),
     ("台灣", "三立綜合台", "三立綜合台", ["https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8"]),
+    # 2026-12-31 湖南卫视替換（舊線全刪；無真4K公開線，主線實測1080p logo核實）
+    ("中国大陆", "湖南卫视 (1080p)", "HunanTV.cn", ["http://192.151.150.154/live/hnws4k.m3u8", "http://222.223.41.27:8888/hls/27/index.m3u8", "http://107.150.60.122/live/hnwshd.m3u8"]),
     ("澳門", "澳視澳門台", "TDMOuMun.mo", ["https://cdn.qd.je/163189/asam"]),
     ("澳門", "澳門綜藝頻道", "TDMEntertainment.mo", ["https://cdn.qd.je/163189/amzy"]),
     ("澳門", "澳門體育頻道", "TDMSports.mo", ["https://cdn.qd.je/163189/amty"]),
@@ -656,6 +658,13 @@ def main():
             return
         # Carson 2026-12-15 指定刪除所有緯來頻道及愛爾達體育
         if re.search(r"緯來|纬来|Videoland|愛爾達體育|爱尔达体育|ELTA.*Sport", split_extinf(info)[2], re.IGNORECASE):
+            return
+        # Carson 2026-12-31：湖南卫视只留實測替換線，其餘全刪
+        if re.search(r"湖南[卫衛]视|HunanTV\.cn", info) and stream_url not in {
+            "http://192.151.150.154/live/hnws4k.m3u8",
+            "http://222.223.41.27:8888/hls/27/index.m3u8",
+            "http://107.150.60.122/live/hnwshd.m3u8",
+        }:
             return
         # Carson 2026-12-16：澳門頻道全部刪除；香港不動
         if region == "澳門":
