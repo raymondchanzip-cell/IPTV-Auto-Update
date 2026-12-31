@@ -448,9 +448,9 @@ http://198.204.228.26/live/cctv8k.m3u8
 #EXTINF:-1  tvg-name="CCTV8K超高清" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png"  group-title="中国大陆",CCTV8K超高清 (备用3)
 http://104.152.209.49:8181/720p/cctv8k.m3u8
 #EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-id="HunanTV.cn" group-title="中国大陆",湖南卫视 (1080p)
-http://192.151.150.154/live/hnws4k.m3u8
+http://222.90.21.30:9901/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-id="HunanTV.cn" group-title="中国大陆",湖南卫视 (1080p) (备用1)
-http://222.223.41.27:8888/hls/27/index.m3u8
+http://192.151.150.154/live/hnws4k.m3u8
 #EXTINF:-1 tvg-name="湖南卫视 (1080p)" tvg-id="HunanTV.cn" group-title="中国大陆",湖南卫视 (1080p) (备用2)
 http://107.150.60.122/live/hnwshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视 (1080p)" tvg-id="江苏卫视" group-title="中国大陆",江苏卫视 (1080p)
